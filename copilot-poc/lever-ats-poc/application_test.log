@@ -1,0 +1,132 @@
+=== Patchright Lever ATS Application Run (IMPROVED): 2026-09-22T01:25:43.718Z ===
+[2026-09-22T01:25:43.719Z] Execution Mode: 🐢 SLOW MODE (enforced human pacing, all delays natural)
+[2026-09-22T01:25:43.720Z] Candidate details initialized (Syed Abdul Momin): {"fullName":"Syed Abdul Momin","email":"syed.abdul.momin@gmail.com","phone":"8076469167","locationQuery":"New Delhi","currentCompany":"Devnity Solution","title":"Full Stack Developer","linkedIn":"https://www.linkedin.com/in/syed-abdul-momin/","twitter":"https://x.com/syedabdulmomin","github":"https://github.com/syedabdulmomin","portfolio":"https://syedabdul.vercel.app","otherWebsite":"https://mominbuilds.vercel.app/","workAuthUS":"No","requireSponsorshipUS":"Yes","gender":"Male","race":"Asian (Not Hispanic or Latino)","veteran":"I am not a veteran","resumeFile":"Syed Abdul Momin(Resume).pdf"}
+[2026-09-22T01:25:43.725Z] 🎲 Randomly selected job [Index 0/8]: Dutch - Software Engineer (Web Developer)
+[2026-09-22T01:25:43.725Z] Apply URL: https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply
+[2026-09-22T01:25:43.725Z] ========================================================================
+[2026-09-22T01:25:43.725Z] 🔒 IP SAFETY PROTOCOL ACTIVE:
+[2026-09-22T01:25:43.725Z]    - Direct residential Indian IP (183.83.158.230, Delhi)
+[2026-09-22T01:25:43.725Z]    - SLOW MODE enforced: all delays natural, no fast-mode capping
+[2026-09-22T01:25:43.725Z]    - hCaptcha pre-wait: 35s idle for trust building
+[2026-09-22T01:25:43.725Z]    - Total pre-submit time target: 60-90 seconds
+[2026-09-22T01:25:43.725Z]    - Headed Chrome with persistent profile
+[2026-09-22T01:25:43.725Z]    - Network careful mode active
+[2026-09-22T01:25:43.725Z] ========================================================================
+[2026-09-22T01:25:52.932Z] [9.2s] STEP: browser_launched {"channel":"chrome","headless":false,"connection":"Direct Native Indian Residential (183.83.158.230, ACT Fibernet Delhi)","slowMode":true}
+[2026-09-22T01:25:53.001Z] Navigating to Lever apply URL: https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply...
+[2026-09-22T01:25:54.695Z] [CAPTCHA-NET-REQ] GET https://js.hcaptcha.com/1/secure-api.js
+[2026-09-22T01:25:55.965Z] [CAPTCHA-NET-RESP] 200 https://js.hcaptcha.com/1/secure-api.js {"status":200,"hasBody":true}
+[2026-09-22T01:25:56.023Z] [CAPTCHA-NET-REQ] GET https://jobs.lever.co/cdn-cgi/challenge-platform/scripts/jsd/main.js
+[2026-09-22T01:25:56.039Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html
+[2026-09-22T01:25:56.040Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html
+[2026-09-22T01:25:56.567Z] [CAPTCHA-NET-REQ] POST https://jobs.lever.co/cdn-cgi/challenge-platform/h/g/jsd/oneshot/330e41bb475c/0.45312111730776883:1790035812:74Ebr34PsQBzA3owcO_VlriKkqZHbKaZfbsSL872rdI/a3ed84b35d392830
+[2026-09-22T01:25:56.911Z] [CAPTCHA-NET-REQ] GET https://js.hcaptcha.com/1/api.js
+[2026-09-22T01:25:56.912Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html {"status":200,"hasBody":true}
+[2026-09-22T01:25:56.922Z] [CAPTCHA-NET-RESP] 200 https://jobs.lever.co/cdn-cgi/challenge-platform/h/g/jsd/oneshot/330e41bb475c/0.45312111730776883:1790035812:74Ebr34PsQBzA3owcO_VlriKkqZHbKaZfbsSL872rdI/a3ed84b35d392830 {"status":200,"hasBody":false}
+[2026-09-22T01:25:57.069Z] [CAPTCHA-NET-REQ] GET https://js.hcaptcha.com/1/api.js
+[2026-09-22T01:25:57.070Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html {"status":200,"hasBody":true}
+[2026-09-22T01:25:57.187Z] [13.5s] STEP: page_opened {"title":"Dutch - Software Engineer (Web Developer)","url":"https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply"}
+[2026-09-22T01:25:57.189Z] Fingerprint audit on page load: {"webdriver":false,"hasChrome":true,"pluginsLength":5,"pwInitScripts":false,"hasHcaptcha":false,"innerWidth":1440,"innerHeight":732,"outerWidth":1440,"outerHeight":875,"timezone":"Asia/Calcutta","platform":"MacIntel","language":"en-US"}
+[2026-09-22T01:25:57.194Z] Initial CAPTCHA scan: {"context":"initial_page_load","timestamp":"2026-09-22T01:25:57.190Z","recaptchaDetected":false,"hcaptchaDetected":true,"turnstileDetected":false,"activeModalChallenge":false,"details":{"recaptchaFrames":[],"hcaptchaFrames":[{"index":0,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false},{"index":1,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false}],"turnstileFrames":[],"challengeContainers":[{"selector":".h-captcha","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"[data-sitekey]","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"#hcaptchaResponseInput","siteKey":null,"hasValue":false,"valueLength":0}],"tokens":{}}}
+[2026-09-22T01:25:57.194Z] 🔒 hCaptcha PRE-WAIT: Allowing 35 seconds for hCaptcha to evaluate browser trust and generate token silently...
+[2026-09-22T01:25:57.194Z]    Do NOT interact with the page during this time. Human is just reading the job description.
+[2026-09-22T01:25:57.514Z] [CAPTCHA-NET-RESP] 200 https://js.hcaptcha.com/1/api.js {"status":200,"hasBody":true}
+[2026-09-22T01:25:57.516Z] [CAPTCHA-NET-REQ] GET https://7261d6f5aba9.w.hcaptcha.com/logo.png
+[2026-09-22T01:25:57.524Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html
+[2026-09-22T01:25:57.524Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html
+[2026-09-22T01:25:58.183Z] [CAPTCHA-NET-RESP] 200 https://js.hcaptcha.com/1/api.js {"status":200,"hasBody":true}
+[2026-09-22T01:25:58.183Z] [CAPTCHA-NET-REQ] GET https://204d20bcc35e.w.hcaptcha.com/logo.png
+[2026-09-22T01:25:58.185Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html
+[2026-09-22T01:25:58.185Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html
+[2026-09-22T01:25:58.228Z] [CAPTCHA-NET-RESP] 200 https://7261d6f5aba9.w.hcaptcha.com/logo.png {"status":200,"hasBody":false}
+[2026-09-22T01:25:58.300Z] [CAPTCHA-NET-REQ] GET https://44ae82b512f7.w.hcaptcha.com/logo.png
+[2026-09-22T01:25:58.304Z] [CAPTCHA-NET-REQ] POST https://api.hcaptcha.com/checksiteconfig
+[2026-09-22T01:25:58.329Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html {"status":200,"hasBody":true}
+[2026-09-22T01:25:58.395Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html {"status":200,"hasBody":true}
+[2026-09-22T01:25:59.341Z] [CAPTCHA-NET-RESP] 200 https://204d20bcc35e.w.hcaptcha.com/logo.png {"status":200,"hasBody":false}
+[2026-09-22T01:25:59.562Z] [CAPTCHA-NET-REQ] GET https://23dc4ea74c77.w.hcaptcha.com/logo.png
+[2026-09-22T01:25:59.565Z] [CAPTCHA-NET-REQ] POST https://api.hcaptcha.com/checksiteconfig
+[2026-09-22T01:25:59.591Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html {"status":200,"hasBody":true}
+[2026-09-22T01:25:59.618Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html {"status":200,"hasBody":true}
+[2026-09-22T01:25:59.677Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/c/98e4eaf566c9ed508e12c9442c9a9ecdbe25b9b104dd1a1d72ab64ee9e56b8e2/hsw.js
+[2026-09-22T01:25:59.678Z] [CAPTCHA-NET-RESP] 200 https://api.hcaptcha.com/checksiteconfig {"status":200,"hasBody":true}
+[2026-09-22T01:26:00.381Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/c/98e4eaf566c9ed508e12c9442c9a9ecdbe25b9b104dd1a1d72ab64ee9e56b8e2/hsw.js {"status":200,"hasBody":true}
+[2026-09-22T01:26:01.237Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/c/98e4eaf566c9ed508e12c9442c9a9ecdbe25b9b104dd1a1d72ab64ee9e56b8e2/hsw.js
+[2026-09-22T01:26:01.260Z] [CAPTCHA-NET-RESP] 200 https://api.hcaptcha.com/checksiteconfig {"status":200,"hasBody":true}
+[2026-09-22T01:26:01.277Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/c/98e4eaf566c9ed508e12c9442c9a9ecdbe25b9b104dd1a1d72ab64ee9e56b8e2/hsw.js {"status":200,"hasBody":true}
+[2026-09-22T01:26:01.287Z] [CAPTCHA-NET-RESP] 200 https://23dc4ea74c77.w.hcaptcha.com/logo.png {"status":200,"hasBody":true}
+[2026-09-22T01:26:32.212Z] hCaptcha pre-wait scan: {"context":"hcaptcha_pre_wait","timestamp":"2026-09-22T01:26:32.204Z","recaptchaDetected":false,"hcaptchaDetected":true,"turnstileDetected":false,"activeModalChallenge":false,"details":{"recaptchaFrames":[],"hcaptchaFrames":[{"index":1,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false},{"index":2,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false}],"turnstileFrames":[],"challengeContainers":[{"selector":".h-captcha","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"[data-sitekey]","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"#hcaptchaResponseInput","siteKey":null,"hasValue":false,"valueLength":0}],"tokens":{}}}
+[2026-09-22T01:26:32.216Z] ⏳ hCaptcha token not yet generated (0 chars). Will re-check before submit.
+[2026-09-22T01:26:32.216Z] Human cadence: Candidate reading full job description and company info (8s pause)...
+[2026-09-22T01:26:42.223Z] Human cadence: Scrolling gently through job overview...
+[2026-09-22T01:26:50.710Z] [67.0s] STEP: scrolled_to_form {"scrollY":1347}
+[2026-09-22T01:26:50.710Z] Human cadence: Candidate locating resume upload button...
+[2026-09-22T01:26:55.105Z] Uploading candidate resume: /Users/aman/Developer/poc/copilot-poc/lever-ats-poc/Syed Abdul Momin(Resume).pdf...
+[2026-09-22T01:26:55.184Z] [CAPTCHA-NET-REQ] POST https://jobs.lever.co/parseResume
+[2026-09-22T01:26:55.185Z] Waiting for Lever resume parser response...
+[2026-09-22T01:26:56.216Z] [CAPTCHA-NET-RESP] 500 https://jobs.lever.co/parseResume {"status":500,"hasBody":true}
+[2026-09-22T01:27:00.114Z] No /parseResume response captured; allowing extra dwell time...
+[2026-09-22T01:27:03.206Z] Fields populated automatically by Lever resume parser: {"name":"","email":"","phone":"","company":""}
+[2026-09-22T01:27:03.206Z] [79.5s] STEP: resume_parsed_and_verified {"name":"","email":"","phone":"","company":""}
+[2026-09-22T01:27:05.707Z] --- Filling Form Strictly Top to Down with Natural Human Pacing ---
+[2026-09-22T01:27:05.708Z] Filling Full Name: "Syed Abdul Momin"...
+[2026-09-22T01:27:11.098Z] Filling Email: "syed.abdul.momin@gmail.com"...
+[2026-09-22T01:27:17.470Z] Filling Phone: "8076469167"...
+[2026-09-22T01:27:21.280Z] Filling Current Location: "New Delhi"...
+[2026-09-22T01:27:23.952Z] Waiting for location dropdown suggestions...
+[2026-09-22T01:27:27.170Z] Selected location dropdown option.
+[2026-09-22T01:27:28.436Z] Filling Current Company: "Devnity Solution"...
+[2026-09-22T01:27:33.075Z] Human scrolling down to URLs section...
+[2026-09-22T01:27:35.987Z] Filling LinkedIn URL: "https://www.linkedin.com/in/syed-abdul-momin/"...
+[2026-09-22T01:27:42.769Z] Filling Twitter URL: "https://x.com/syedabdulmomin"...
+[2026-09-22T01:27:48.803Z] Filling GitHub URL: "https://github.com/syedabdulmomin"...
+[2026-09-22T01:27:55.103Z] Filling Portfolio URL: "https://syedabdul.vercel.app"...
+[2026-09-22T01:28:01.092Z] Filling Other website URL: "https://mominbuilds.vercel.app/"...
+[2026-09-22T01:28:06.520Z] Human scrolling down to Work Authorization questions...
+[2026-09-22T01:28:09.377Z] Answering Work Authorization radio questions...
+[2026-09-22T01:28:09.394Z] Human scrolling down to voluntary EEO survey...
+[2026-09-22T01:28:12.253Z] Answering voluntary EEO demographic survey...
+[2026-09-22T01:28:13.370Z] Selected Gender: "Male"
+[2026-09-22T01:28:16.242Z] Selected Race: "Asian (Not Hispanic or Latino)"
+[2026-09-22T01:28:19.113Z] Selected Veteran: "I am not a veteran"
+[2026-09-22T01:28:20.703Z] [157.0s] STEP: all_fields_populated {"timestamp":"2026-09-22T01:28:20.703Z"}
+[2026-09-22T01:28:20.703Z] Human cadence: Candidate reviewing entire form before submitting...
+[2026-09-22T01:28:35.525Z] Total elapsed interaction time before submitting: 171.8 seconds.
+[2026-09-22T01:28:35.624Z] --- Executing Pre-Submit CAPTCHA & Form Validation Audit ---
+[2026-09-22T01:28:35.626Z] Pre-submit CAPTCHA scan findings: {"context":"pre_submit","timestamp":"2026-09-22T01:28:35.625Z","recaptchaDetected":false,"hcaptchaDetected":true,"turnstileDetected":false,"activeModalChallenge":false,"details":{"recaptchaFrames":[],"hcaptchaFrames":[{"index":1,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false},{"index":2,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false}],"turnstileFrames":[],"challengeContainers":[{"selector":".h-captcha","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"[data-sitekey]","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"#hcaptchaResponseInput","siteKey":null,"hasValue":false,"valueLength":0}],"tokens":{}}}
+[2026-09-22T01:28:35.628Z] hCaptcha token length before submit: {"hTokenLength":0}
+[2026-09-22T01:28:35.629Z] Form validation check before clicking submit: {"formValid":true,"invalidCount":0,"invalidFields":[],"nameVal":"Syed Abdul Momin","emailVal":"syed.abdul.momin@gmail.com","phoneVal":"8076469167","locationVal":"New Delhi, Delhi, IND","selectedLocationVal":"{\"name\":\"New Delhi, Delhi, IND\",\"id\":\"498e47eb8e7601235a9e274f0cb69cee6705cfe0\"}","orgVal":"Devnity Solution","linkedinVal":"https://www.linkedin.com/in/syed-abdul-momin/","githubVal":"https://github.com/syedabdulmomin","hTokenVal":null}
+[2026-09-22T01:28:35.630Z] [171.9s] STEP: pre_submit_audit {"preSubmitCaptcha":{"context":"pre_submit","timestamp":"2026-09-22T01:28:35.625Z","recaptchaDetected":false,"hcaptchaDetected":true,"turnstileDetected":false,"activeModalChallenge":false,"details":{"recaptchaFrames":[],"hcaptchaFrames":[{"index":1,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false},{"index":2,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false}],"turnstileFrames":[],"challengeContainers":[{"selector":".h-captcha","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"[data-sitekey]","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"#hcaptchaResponseInput","siteKey":null,"hasValue":false,"valueLength":0}],"tokens":{}}},"formValidation":{"formValid":true,"invalidCount":0,"invalidFields":[],"nameVal":"Syed Abdul Momin","emailVal":"syed.abdul.momin@gmail.com","phoneVal":"8076469167","locationVal":"New Delhi, Delhi, IND","selectedLocationVal":"{\"name\":\"New Delhi, Delhi, IND\",\"id\":\"498e47eb8e7601235a9e274f0cb69cee6705cfe0\"}","orgVal":"Devnity Solution","linkedinVal":"https://www.linkedin.com/in/syed-abdul-momin/","githubVal":"https://github.com/syedabdulmomin","hTokenVal":null}}
+[2026-09-22T01:28:35.630Z] ⏳ hCaptcha token not yet generated. Waiting additional 20s...
+[2026-09-22T01:28:55.637Z] hCaptcha token length after extra wait: {"hTokenLength":0}
+[2026-09-22T01:28:57.424Z] Moving mouse curve to Submit button (#btn-submit)...
+[2026-09-22T01:28:58.064Z] Human hesitation pause (3.5s) over Submit button...
+[2026-09-22T01:29:01.565Z] Dispatching native hardware mouse click on Submit button...
+[2026-09-22T01:29:01.720Z] [198.0s] STEP: submit_clicked {"timestamp":"2026-09-22T01:29:01.720Z"}
+[2026-09-22T01:29:02.075Z] --- Monitoring Post-Submit State & CAPTCHA Telemetry ---
+[2026-09-22T01:29:02.081Z] [CAPTCHA-NET-REQ] POST https://api.hcaptcha.com/getcaptcha/e33f87f8-88ec-4e1a-9a13-df9bbb1d8120
+[2026-09-22T01:29:02.783Z] [CAPTCHA-NET-REQ] GET https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/challenge/image_label_binary/challenge.js
+[2026-09-22T01:29:02.785Z] [CAPTCHA-NET-RESP] 200 https://api.hcaptcha.com/getcaptcha/e33f87f8-88ec-4e1a-9a13-df9bbb1d8120 {"status":200,"hasBody":true}
+[2026-09-22T01:29:03.157Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/2c9d14bccb59da8edd32fa721582091d259f5941bf4dd0a0492d13cb48bd8e60/283b7ec542952a95e85287697f86c5efaa0f771acef8dc699b9c87bb3607a2b9.jpeg
+[2026-09-22T01:29:03.157Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/e53a5bc3cca001f35b65921f16c44c6653231f8ae0e3c43b942b84809f00d7ab/f9ebf7f54554062cf05c0ab0f4f675c1715e7f9fcf089b3caabf9499f673f452.jpeg
+[2026-09-22T01:29:03.169Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/6b30bf34340c699bacefb3c76a7790ce3d1b6f96082fdae9067587aaade541f5/34c3818ee4fbfbd27664621a578a23a3e9319515d33f655fefd369dde076f905.jpeg
+[2026-09-22T01:29:03.169Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/6df2b8294aba7068c57e84991503e23b8e24349ac9074f73d767a4ab08cb12fb/9193241bc50b3849f7fe01b7065a29f23018378180326b04e773b7d43413aacd.jpeg
+[2026-09-22T01:29:03.170Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/f5dfb398021b51674d8c2e4523d34a9f3adaafd1f57930a56405d0c63eb54048/d5bdca3b05aaa30bc7d0d51059cd593628652e032b42e0f28feaec92817c78d5.jpeg
+[2026-09-22T01:29:03.170Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/f5663a07ed49dafef1cc770d1d6a9e8685194a4b02edf76cf0bca8c62ef91b5c/8dd97a3e8472897ae08a015820899e1d588bcf56cd9f5530cc4857d46921cae1.jpeg
+[2026-09-22T01:29:03.171Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/5e60907d96050b349f19606c005dce7e5520dcab8fa9da1e4dc3bca131721983/42909cedd4d98a99c82b2569e1e34dc4bb767d001e65c41d63a69d526d150267.jpeg
+[2026-09-22T01:29:03.171Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/9458fad1211b87e9bda1a7e28064f488cce2d56eba0565b51e7bcebf9f0b0d3f/6191aa3b30fb2a3ff86b79628bdad1b25d43e6d10c24c798d5894d8d8784ecad.jpeg
+[2026-09-22T01:29:03.171Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/7e47f0c16d7e0f59f39b7568bfbd10e2e2f149845bc37ea79654f6089fc37fde/1ac605f12ff01bee422b5abff0f85266f56c8c13ddfd973dbd3ebf99271da289.jpeg
+[2026-09-22T01:29:03.171Z] [CAPTCHA-NET-REQ] GET https://imgs3.hcaptcha.com/tip/dffeeeef0fe4b6a94a03f553a6cfc119490c98a137f17a5ec3365c08ba237f9c/a87505eb3acf5a700f702613ab926093c04d8ac9dab55f299ad14563346e648d.jpeg
+[2026-09-22T01:29:03.172Z] [CAPTCHA-NET-RESP] 200 https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/challenge/image_label_binary/challenge.js {"status":200,"hasBody":true}
+[2026-09-22T01:29:04.050Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/f5dfb398021b51674d8c2e4523d34a9f3adaafd1f57930a56405d0c63eb54048/d5bdca3b05aaa30bc7d0d51059cd593628652e032b42e0f28feaec92817c78d5.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:04.087Z] [Second 2] 🚨 Interactive CAPTCHA challenge modal detected! {"context":"post_submit_sec_2","timestamp":"2026-09-22T01:29:04.086Z","recaptchaDetected":false,"hcaptchaDetected":true,"turnstileDetected":false,"activeModalChallenge":true,"details":{"recaptchaFrames":[],"hcaptchaFrames":[{"index":1,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"hidden","computedDisplay":"block","visible":false},{"index":2,"src":"https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en","title":"Widget containing checkbox for hCaptcha security challenge","width":1425,"height":732,"computedVisibility":"visible","computedDisplay":"block","visible":true}],"turnstileFrames":[],"challengeContainers":[{"selector":".h-captcha","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"[data-sitekey]","siteKey":"e33f87f8-88ec-4e1a-9a13-df9bbb1d8120","hasValue":false,"valueLength":0},{"selector":"#hcaptchaResponseInput","siteKey":null,"hasValue":false,"valueLength":0}],"tokens":{}}}
+[2026-09-22T01:29:04.094Z] ⚠️ CapSolver API key not set (CAPSOLVER_API_KEY env var). Skipping auto-solve.
+[2026-09-22T01:29:04.214Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/6b30bf34340c699bacefb3c76a7790ce3d1b6f96082fdae9067587aaade541f5/34c3818ee4fbfbd27664621a578a23a3e9319515d33f655fefd369dde076f905.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:04.215Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/2c9d14bccb59da8edd32fa721582091d259f5941bf4dd0a0492d13cb48bd8e60/283b7ec542952a95e85287697f86c5efaa0f771acef8dc699b9c87bb3607a2b9.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:04.215Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/6df2b8294aba7068c57e84991503e23b8e24349ac9074f73d767a4ab08cb12fb/9193241bc50b3849f7fe01b7065a29f23018378180326b04e773b7d43413aacd.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:04.234Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/e53a5bc3cca001f35b65921f16c44c6653231f8ae0e3c43b942b84809f00d7ab/f9ebf7f54554062cf05c0ab0f4f675c1715e7f9fcf089b3caabf9499f673f452.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:04.931Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/9458fad1211b87e9bda1a7e28064f488cce2d56eba0565b51e7bcebf9f0b0d3f/6191aa3b30fb2a3ff86b79628bdad1b25d43e6d10c24c798d5894d8d8784ecad.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:05.049Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/7e47f0c16d7e0f59f39b7568bfbd10e2e2f149845bc37ea79654f6089fc37fde/1ac605f12ff01bee422b5abff0f85266f56c8c13ddfd973dbd3ebf99271da289.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:05.082Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/dffeeeef0fe4b6a94a03f553a6cfc119490c98a137f17a5ec3365c08ba237f9c/a87505eb3acf5a700f702613ab926093c04d8ac9dab55f299ad14563346e648d.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:05.212Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/5e60907d96050b349f19606c005dce7e5520dcab8fa9da1e4dc3bca131721983/42909cedd4d98a99c82b2569e1e34dc4bb767d001e65c41d63a69d526d150267.jpeg {"status":200,"hasBody":true}
+[2026-09-22T01:29:05.238Z] [CAPTCHA-NET-RESP] 200 https://imgs3.hcaptcha.com/tip/f5663a07ed49dafef1cc770d1d6a9e8685194a4b02edf76cf0bca8c62ef91b5c/8dd97a3e8472897ae08a015820899e1d588bcf56cd9f5530cc4857d46921cae1.jpeg {"status":200,"hasBody":true}

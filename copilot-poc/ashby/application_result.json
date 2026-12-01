@@ -1,0 +1,2441 @@
+{
+  "startTime": "2026-09-17T20:11:54.159Z",
+  "status": "SUCCESS_CLEAN_PASS",
+  "ats": "ashby",
+  "library": "patchright",
+  "resumeMatched": "resume.pdf",
+  "jobDetails": {
+    "jobId": "6a8330693eeac101cfa9e013",
+    "title": "Full-Stack Engineer",
+    "company": "Kindred",
+    "companySlug": "kindred",
+    "location": "United States",
+    "workModel": "Remote",
+    "applyUrl": "https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586/application",
+    "matchRationale": "Direct match for Aman Gupta: Full-Stack Engineer role at Kindred"
+  },
+  "candidateDetails": {
+    "fullName": "Aman Gupta",
+    "firstName": "Aman",
+    "lastName": "Gupta",
+    "email": "amangupta954055@gmail.com",
+    "phone": "8076469167",
+    "location": "India",
+    "currentCompany": "Devnity Solution",
+    "title": "Full Stack Developer",
+    "linkedIn": "https://www.linkedin.com/in/aman-gupta-673977414/",
+    "github": "https://github.com/noobie-sys",
+    "portfolio": "https://noobie-sys.vercel.app",
+    "website": "https://noobie-sys.vercel.app",
+    "twitter": "https://x.com/amangupta",
+    "pronouns": "He/Him",
+    "compensationExpectations": "$10,000 - $20,000 USD",
+    "resumeFile": "resume.pdf"
+  },
+  "fingerprintChecks": {
+    "webdriver": false,
+    "hasChrome": true,
+    "pluginsLength": 5,
+    "pwInitScripts": false,
+    "innerWidth": 1440,
+    "innerHeight": 813,
+    "outerWidth": 1440,
+    "outerHeight": 900
+  },
+  "formAnalysis": {
+    "initialFieldsCount": 64,
+    "fieldsPreUpload": [
+      {
+        "tagName": "INPUT",
+        "type": "file",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Autofill from resume"
+      },
+      {
+        "tagName": "BUTTON",
+        "type": "submit",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "_systemfield_name",
+        "name": "_systemfield_name",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": true,
+        "ariaLabel": "",
+        "label": "Full Name (Legal)"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "email",
+        "id": "_systemfield_email",
+        "name": "_systemfield_email",
+        "placeholder": "hello@example.com...",
+        "value": "",
+        "checked": false,
+        "required": true,
+        "ariaLabel": "",
+        "label": "Email"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "tel",
+        "id": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+        "name": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+        "placeholder": "1-415-555-1234...",
+        "value": "",
+        "checked": false,
+        "required": true,
+        "ariaLabel": "",
+        "label": "Phone"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "",
+        "name": "",
+        "placeholder": "Start typing...",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      },
+      {
+        "tagName": "BUTTON",
+        "type": "submit",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+        "name": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Current Company"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "file",
+        "id": "_systemfield_resume",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": true,
+        "ariaLabel": "",
+        "label": "Resume"
+      },
+      {
+        "tagName": "BUTTON",
+        "type": "submit",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Upload File"
+      },
+      {
+        "tagName": "BUTTON",
+        "type": "submit",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      },
+      {
+        "tagName": "BUTTON",
+        "type": "submit",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "c8a255ef-176e-42d3-8b57-47a0738ba3ea",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-0",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Prefer not to say"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-1",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Not represented here"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-2",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "She/Her"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-3",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "He/Him"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-4",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "They/Them"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-5",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Xe/Xem"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-6",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Ze/Hir"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "49530f53-1dac-4f13-9f3c-74b11a713099",
+        "name": "49530f53-1dac-4f13-9f3c-74b11a713099",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": true,
+        "ariaLabel": "",
+        "label": "LinkedIn URL"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+        "name": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Twitter URL"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+        "name": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "GitHub URL"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+        "name": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Portfolio URL"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+        "name": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Other Website"
+      },
+      {
+        "tagName": "TEXTAREA",
+        "type": "textarea",
+        "id": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+        "name": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+        "placeholder": "Type here...",
+        "value": "",
+        "checked": false,
+        "required": true,
+        "ariaLabel": "",
+        "label": "What attracts you to this opportunity at Kindred?"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-0",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Under 30"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-1",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "30-39"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-2",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "40-49"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-3",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "50-59"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-4",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "60 or older"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-5",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "I prefer not to answer"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-0",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Man"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-1",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Woman"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-2",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Non-Binary"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-3",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Another Gender Identity"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-4",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "I prefer not to answer"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-0",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Yes"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-1",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "No"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "radio",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-2",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "I prefer not to answer"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-0",
+        "name": "Bisexual",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Bisexual"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-1",
+        "name": "Lesbian",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Lesbian"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-2",
+        "name": "Gay",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Gay"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-3",
+        "name": "Queer",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Queer"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-4",
+        "name": "Heterosexual / straight",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Heterosexual / straight"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-5",
+        "name": "Other",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Other"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-6",
+        "name": "I prefer not to answer",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "I prefer not to answer"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-0",
+        "name": "Asian or Asian American",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Asian or Asian American"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-1",
+        "name": "Black or African American",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Black or African American"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-2",
+        "name": "Hispanic or Latine",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Hispanic or Latine"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-3",
+        "name": "Indigenous or Native American",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Indigenous or Native American"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-4",
+        "name": "Native Hawaiian or Other Pacific Islander",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Native Hawaiian or Other Pacific Islander"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-5",
+        "name": "White",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "White"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-6",
+        "name": "Other",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Other"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-7",
+        "name": "I prefer not to answer",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "I prefer not to answer"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-0",
+        "name": "Person with disability",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Person with disability"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-1",
+        "name": "Neurodiverse",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Neurodiverse"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-2",
+        "name": "Veteran",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Veteran"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-3",
+        "name": "Parent",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Parent"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-4",
+        "name": "Refugee or immigrant",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Refugee or immigrant"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-5",
+        "name": "None of the above",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "None of the above"
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-6",
+        "name": "I prefer not to answer",
+        "placeholder": "",
+        "value": "on",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "I prefer not to answer"
+      },
+      {
+        "tagName": "BUTTON",
+        "type": "submit",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": "Autofill from resume"
+      },
+      {
+        "tagName": "TEXTAREA",
+        "type": "textarea",
+        "id": "g-recaptcha-response-100000",
+        "name": "g-recaptcha-response",
+        "placeholder": "",
+        "value": "",
+        "checked": false,
+        "required": false,
+        "ariaLabel": "",
+        "label": ""
+      }
+    ],
+    "autofillCompletedDetected": true,
+    "autofilledFields": [
+      {
+        "id": "_systemfield_name",
+        "name": "_systemfield_name",
+        "type": "text",
+        "label": "Full Name (Legal)",
+        "value": "Aman Gupta",
+        "checked": false,
+        "isFilled": true,
+        "required": true
+      },
+      {
+        "id": "_systemfield_email",
+        "name": "_systemfield_email",
+        "type": "email",
+        "label": "Email",
+        "value": "amangupta954055@gmail.com",
+        "checked": false,
+        "isFilled": true,
+        "required": true
+      },
+      {
+        "id": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+        "name": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+        "type": "text",
+        "label": "GitHub URL",
+        "value": "https://github.com/noobie-sys/floatingnote",
+        "checked": false,
+        "isFilled": true,
+        "required": false
+      }
+    ],
+    "unfilledFieldsToComplete": [
+      {
+        "id": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+        "name": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+        "type": "tel",
+        "label": "Phone",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": true
+      },
+      {
+        "id": "",
+        "name": "",
+        "type": "text",
+        "label": "",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+        "name": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+        "type": "text",
+        "label": "Current Company",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "",
+        "name": "c8a255ef-176e-42d3-8b57-47a0738ba3ea",
+        "type": "checkbox",
+        "label": "",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-0",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "Prefer not to say",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-1",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "Not represented here",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-2",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "She/Her",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-3",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "He/Him",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-4",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "They/Them",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-5",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "Xe/Xem",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-6",
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "type": "radio",
+        "label": "Ze/Hir",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "49530f53-1dac-4f13-9f3c-74b11a713099",
+        "name": "49530f53-1dac-4f13-9f3c-74b11a713099",
+        "type": "text",
+        "label": "LinkedIn URL",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": true
+      },
+      {
+        "id": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+        "name": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+        "type": "text",
+        "label": "Twitter URL",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+        "name": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+        "type": "text",
+        "label": "Portfolio URL",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+        "name": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+        "type": "text",
+        "label": "Other Website",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+        "name": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+        "type": "textarea",
+        "label": "What attracts you to this opportunity at Kindred?",
+        "value": "",
+        "checked": false,
+        "isFilled": false,
+        "required": true
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-0",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "type": "radio",
+        "label": "Under 30",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-1",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "type": "radio",
+        "label": "30-39",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-2",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "type": "radio",
+        "label": "40-49",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-3",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "type": "radio",
+        "label": "50-59",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-4",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "type": "radio",
+        "label": "60 or older",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-5",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "type": "radio",
+        "label": "I prefer not to answer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-0",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "type": "radio",
+        "label": "Man",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-1",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "type": "radio",
+        "label": "Woman",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-2",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "type": "radio",
+        "label": "Non-Binary",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-3",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "type": "radio",
+        "label": "Another Gender Identity",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-4",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "type": "radio",
+        "label": "I prefer not to answer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-0",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "type": "radio",
+        "label": "Yes",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-1",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "type": "radio",
+        "label": "No",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-2",
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "type": "radio",
+        "label": "I prefer not to answer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-0",
+        "name": "Bisexual",
+        "type": "checkbox",
+        "label": "Bisexual",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-1",
+        "name": "Lesbian",
+        "type": "checkbox",
+        "label": "Lesbian",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-2",
+        "name": "Gay",
+        "type": "checkbox",
+        "label": "Gay",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-3",
+        "name": "Queer",
+        "type": "checkbox",
+        "label": "Queer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-4",
+        "name": "Heterosexual / straight",
+        "type": "checkbox",
+        "label": "Heterosexual / straight",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-5",
+        "name": "Other",
+        "type": "checkbox",
+        "label": "Other",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-6",
+        "name": "I prefer not to answer",
+        "type": "checkbox",
+        "label": "I prefer not to answer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-0",
+        "name": "Asian or Asian American",
+        "type": "checkbox",
+        "label": "Asian or Asian American",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-1",
+        "name": "Black or African American",
+        "type": "checkbox",
+        "label": "Black or African American",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-2",
+        "name": "Hispanic or Latine",
+        "type": "checkbox",
+        "label": "Hispanic or Latine",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-3",
+        "name": "Indigenous or Native American",
+        "type": "checkbox",
+        "label": "Indigenous or Native American",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-4",
+        "name": "Native Hawaiian or Other Pacific Islander",
+        "type": "checkbox",
+        "label": "Native Hawaiian or Other Pacific Islander",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-5",
+        "name": "White",
+        "type": "checkbox",
+        "label": "White",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-6",
+        "name": "Other",
+        "type": "checkbox",
+        "label": "Other",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-7",
+        "name": "I prefer not to answer",
+        "type": "checkbox",
+        "label": "I prefer not to answer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-0",
+        "name": "Person with disability",
+        "type": "checkbox",
+        "label": "Person with disability",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-1",
+        "name": "Neurodiverse",
+        "type": "checkbox",
+        "label": "Neurodiverse",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-2",
+        "name": "Veteran",
+        "type": "checkbox",
+        "label": "Veteran",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-3",
+        "name": "Parent",
+        "type": "checkbox",
+        "label": "Parent",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-4",
+        "name": "Refugee or immigrant",
+        "type": "checkbox",
+        "label": "Refugee or immigrant",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-5",
+        "name": "None of the above",
+        "type": "checkbox",
+        "label": "None of the above",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      },
+      {
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-6",
+        "name": "I prefer not to answer",
+        "type": "checkbox",
+        "label": "I prefer not to answer",
+        "value": "on",
+        "checked": false,
+        "isFilled": false,
+        "required": false
+      }
+    ],
+    "fieldsPostFill": [
+      {
+        "name": "_systemfield_name",
+        "id": "_systemfield_name",
+        "type": "text",
+        "value": "Aman Gupta",
+        "valid": true
+      },
+      {
+        "name": "_systemfield_email",
+        "id": "_systemfield_email",
+        "type": "email",
+        "value": "amangupta954055@gmail.com",
+        "valid": true
+      },
+      {
+        "name": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+        "id": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+        "type": "tel",
+        "value": "8076469167",
+        "valid": true
+      },
+      {
+        "name": "",
+        "id": "",
+        "type": "text",
+        "value": "India",
+        "valid": true
+      },
+      {
+        "name": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+        "id": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+        "type": "text",
+        "value": "Devnity Solution",
+        "valid": true
+      },
+      {
+        "name": "c8a255ef-176e-42d3-8b57-47a0738ba3ea",
+        "id": "",
+        "type": "checkbox",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-1",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-3",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-4",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-5",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+        "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-6",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "49530f53-1dac-4f13-9f3c-74b11a713099",
+        "id": "49530f53-1dac-4f13-9f3c-74b11a713099",
+        "type": "text",
+        "value": "https://www.linkedin.com/in/am",
+        "valid": true
+      },
+      {
+        "name": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+        "id": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+        "type": "text",
+        "value": "https://noobie-sys.vercel.app",
+        "valid": true
+      },
+      {
+        "name": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+        "id": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+        "type": "text",
+        "value": "https://github.com/noobie-sys/",
+        "valid": true
+      },
+      {
+        "name": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+        "id": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+        "type": "text",
+        "value": "https://noobie-sys.vercel.app",
+        "valid": true
+      },
+      {
+        "name": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+        "id": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+        "type": "text",
+        "value": "https://noobie-sys.vercel.app",
+        "valid": true
+      },
+      {
+        "name": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+        "id": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+        "type": "textarea",
+        "value": "",
+        "valid": false
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-1",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-3",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-4",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-5",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-1",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-3",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-4",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-1",
+        "type": "radio",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Bisexual",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-0",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Lesbian",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-1",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Gay",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-2",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Queer",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-3",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Heterosexual / straight",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-4",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Other",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-5",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "I prefer not to answer",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-6",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Asian or Asian American",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-0",
+        "type": "checkbox",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "Black or African American",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-1",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Hispanic or Latine",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-2",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Indigenous or Native American",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-3",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Native Hawaiian or Other Pacific Islander",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-4",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "White",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-5",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Other",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-6",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "I prefer not to answer",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-7",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Person with disability",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-0",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Neurodiverse",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-1",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Veteran",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-2",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Parent",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-3",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Refugee or immigrant",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-4",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "None of the above",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-5",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "I prefer not to answer",
+        "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-6",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      }
+    ]
+  },
+  "captchaDetection": {
+    "beforeSubmit": {
+      "context": "pre_submit",
+      "timestamp": "2026-09-17T20:12:43.197Z",
+      "recaptchaDetected": true,
+      "hcaptchaDetected": false,
+      "turnstileDetected": false,
+      "activeModalChallenge": false,
+      "details": {
+        "recaptchaFrames": [
+          {
+            "index": 0,
+            "src": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&co=a",
+            "title": "reCAPTCHA",
+            "width": 256,
+            "height": 60,
+            "visible": false
+          }
+        ],
+        "hcaptchaFrames": [],
+        "turnstileFrames": [],
+        "challengeContainers": [
+          {
+            "selector": "textarea[id*=\"recaptcha\"]",
+            "siteKey": null,
+            "hasValue": true,
+            "valueLength": 2297
+          }
+        ],
+        "tokens": {
+          "textarea[id*=\"recaptcha\"]": "0cAFcWeA5pBYLaZ3FqY4hb10s..."
+        }
+      }
+    },
+    "afterSubmit": {
+      "context": "post_submit_sec_20",
+      "timestamp": "2026-09-17T20:13:05.759Z",
+      "recaptchaDetected": true,
+      "hcaptchaDetected": false,
+      "turnstileDetected": false,
+      "activeModalChallenge": false,
+      "details": {
+        "recaptchaFrames": [
+          {
+            "index": 0,
+            "src": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&co=a",
+            "title": "reCAPTCHA",
+            "width": 256,
+            "height": 60,
+            "visible": false
+          }
+        ],
+        "hcaptchaFrames": [],
+        "turnstileFrames": [],
+        "challengeContainers": [
+          {
+            "selector": "textarea[id*=\"recaptcha\"]",
+            "siteKey": null,
+            "hasValue": true,
+            "valueLength": 2318
+          }
+        ],
+        "tokens": {
+          "textarea[id*=\"recaptcha\"]": "0cAFcWeA606NyNPAItWH_N1Dg..."
+        }
+      }
+    },
+    "challengeAppeared": false,
+    "tokenGeneratedSilently": true
+  },
+  "steps": [
+    {
+      "step": "browser_launched",
+      "timestamp": "2026-09-17T20:11:56.130Z",
+      "details": {
+        "library": "patchright",
+        "mode": "headed",
+        "channel": "chrome",
+        "viewport": "natural"
+      }
+    },
+    {
+      "step": "page_opened",
+      "timestamp": "2026-09-17T20:12:09.108Z",
+      "details": {
+        "title": "Full-Stack Engineer @ Kindred",
+        "url": "https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586/application"
+      }
+    },
+    {
+      "step": "scrolled_to_form",
+      "timestamp": "2026-09-17T20:12:12.452Z",
+      "details": {
+        "scrollY": 640
+      }
+    },
+    {
+      "step": "form_structure_analyzed_pre_upload",
+      "timestamp": "2026-09-17T20:12:12.476Z",
+      "details": {
+        "totalElements": 64
+      }
+    },
+    {
+      "step": "resume_uploaded",
+      "timestamp": "2026-09-17T20:12:19.178Z",
+      "details": {
+        "resumeFile": "resume.pdf",
+        "autofillDetected": true
+      }
+    },
+    {
+      "step": "resume_autofill_analyzed",
+      "timestamp": "2026-09-17T20:12:20.359Z",
+      "details": {
+        "autofilledCount": 3,
+        "unfilledCount": 52,
+        "autofilledFields": [
+          "Full Name (Legal)",
+          "Email",
+          "GitHub URL"
+        ],
+        "unfilledFields": [
+          "Phone",
+          "",
+          "Current Company",
+          "c8a255ef-176e-42d3-8b57-47a0738ba3ea",
+          "Prefer not to say",
+          "Not represented here",
+          "She/Her",
+          "He/Him",
+          "They/Them",
+          "Xe/Xem",
+          "Ze/Hir",
+          "LinkedIn URL",
+          "Twitter URL",
+          "Portfolio URL",
+          "Other Website",
+          "What attracts you to this opportunity at Kindred?",
+          "Under 30",
+          "30-39",
+          "40-49",
+          "50-59",
+          "60 or older",
+          "I prefer not to answer",
+          "Man",
+          "Woman",
+          "Non-Binary",
+          "Another Gender Identity",
+          "I prefer not to answer",
+          "Yes",
+          "No",
+          "I prefer not to answer",
+          "Bisexual",
+          "Lesbian",
+          "Gay",
+          "Queer",
+          "Heterosexual / straight",
+          "Other",
+          "I prefer not to answer",
+          "Asian or Asian American",
+          "Black or African American",
+          "Hispanic or Latine",
+          "Indigenous or Native American",
+          "Native Hawaiian or Other Pacific Islander",
+          "White",
+          "Other",
+          "I prefer not to answer",
+          "Person with disability",
+          "Neurodiverse",
+          "Veteran",
+          "Parent",
+          "Refugee or immigrant",
+          "None of the above",
+          "I prefer not to answer"
+        ]
+      }
+    },
+    {
+      "step": "remaining_fields_completed",
+      "timestamp": "2026-09-17T20:12:41.587Z",
+      "details": {
+        "timestamp": "2026-09-17T20:12:41.587Z"
+      }
+    },
+    {
+      "step": "pre_submit_audit",
+      "timestamp": "2026-09-17T20:12:43.417Z",
+      "details": {
+        "preSubmitCaptcha": {
+          "context": "pre_submit",
+          "timestamp": "2026-09-17T20:12:43.197Z",
+          "recaptchaDetected": true,
+          "hcaptchaDetected": false,
+          "turnstileDetected": false,
+          "activeModalChallenge": false,
+          "details": {
+            "recaptchaFrames": [
+              {
+                "index": 0,
+                "src": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeFb_YUAAAAALUD5h-BiQEp8JaFChe0e0A6r49Y&co=a",
+                "title": "reCAPTCHA",
+                "width": 256,
+                "height": 60,
+                "visible": false
+              }
+            ],
+            "hcaptchaFrames": [],
+            "turnstileFrames": [],
+            "challengeContainers": [
+              {
+                "selector": "textarea[id*=\"recaptcha\"]",
+                "siteKey": null,
+                "hasValue": true,
+                "valueLength": 2297
+              }
+            ],
+            "tokens": {
+              "textarea[id*=\"recaptcha\"]": "0cAFcWeA5pBYLaZ3FqY4hb10s..."
+            }
+          }
+        },
+        "formAudit": {
+          "allRequiredValid": false,
+          "invalidCount": 1,
+          "invalidFields": [
+            {
+              "name": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+              "id": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+              "type": "textarea",
+              "error": "Please fill out this field."
+            }
+          ],
+          "filledSummary": [
+            {
+              "name": "_systemfield_name",
+              "id": "_systemfield_name",
+              "type": "text",
+              "value": "Aman Gupta",
+              "valid": true
+            },
+            {
+              "name": "_systemfield_email",
+              "id": "_systemfield_email",
+              "type": "email",
+              "value": "amangupta954055@gmail.com",
+              "valid": true
+            },
+            {
+              "name": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+              "id": "938afce6-11c1-45ba-8956-9dec70df1ab3",
+              "type": "tel",
+              "value": "8076469167",
+              "valid": true
+            },
+            {
+              "name": "",
+              "id": "",
+              "type": "text",
+              "value": "India",
+              "valid": true
+            },
+            {
+              "name": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+              "id": "c208a0e6-3328-4179-a7d5-5cb6519ea9dc",
+              "type": "text",
+              "value": "Devnity Solution",
+              "valid": true
+            },
+            {
+              "name": "c8a255ef-176e-42d3-8b57-47a0738ba3ea",
+              "id": "",
+              "type": "checkbox",
+              "value": "CHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-0",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-1",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-2",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-3",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-4",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-5",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b",
+              "id": "6f9164af-3f4d-4a30-a47f-592cbd87563f_7b930ff7-8e78-44b6-aee8-acc4b826435b-labeled-radio-6",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "49530f53-1dac-4f13-9f3c-74b11a713099",
+              "id": "49530f53-1dac-4f13-9f3c-74b11a713099",
+              "type": "text",
+              "value": "https://www.linkedin.com/in/am",
+              "valid": true
+            },
+            {
+              "name": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+              "id": "5c3bc488-743d-495c-a495-1bdc4dbb86f9",
+              "type": "text",
+              "value": "https://noobie-sys.vercel.app",
+              "valid": true
+            },
+            {
+              "name": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+              "id": "19bd58ae-0c3b-4ff4-87a8-a006ec345394",
+              "type": "text",
+              "value": "https://github.com/noobie-sys/",
+              "valid": true
+            },
+            {
+              "name": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+              "id": "0d955d89-a903-40e3-b02f-4a60e36b3c8c",
+              "type": "text",
+              "value": "https://noobie-sys.vercel.app",
+              "valid": true
+            },
+            {
+              "name": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+              "id": "b2d6d9d5-b091-4c8e-978f-57da50ec7047",
+              "type": "text",
+              "value": "https://noobie-sys.vercel.app",
+              "valid": true
+            },
+            {
+              "name": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+              "id": "2ba21efc-924b-4cb8-be71-271c8a90e51a",
+              "type": "textarea",
+              "value": "",
+              "valid": false
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-0",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-1",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-2",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-3",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-4",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_cf0f1bc7-7ce6-4eb3-aebc-b6562141cb68-labeled-radio-5",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-0",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-1",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-2",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-3",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_8d7dcc65-3a0b-476a-b679-574b869780bb-labeled-radio-4",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-0",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-1",
+              "type": "radio",
+              "value": "CHECKED",
+              "valid": true
+            },
+            {
+              "name": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_0a90dc7e-908c-449f-9151-95612d844b10-labeled-radio-2",
+              "type": "radio",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Bisexual",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-0",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Lesbian",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-1",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Gay",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-2",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Queer",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-3",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Heterosexual / straight",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-4",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Other",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-5",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "I prefer not to answer",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a63b6f87-d090-40f0-a462-bf5bb03f5e45-labeled-checkbox-6",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Asian or Asian American",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-0",
+              "type": "checkbox",
+              "value": "CHECKED",
+              "valid": true
+            },
+            {
+              "name": "Black or African American",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-1",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Hispanic or Latine",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-2",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Indigenous or Native American",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-3",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Native Hawaiian or Other Pacific Islander",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-4",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "White",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-5",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Other",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-6",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "I prefer not to answer",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_1e21d43f-548e-481a-aa5f-f048c73f3de3-labeled-checkbox-7",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Person with disability",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-0",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Neurodiverse",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-1",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Veteran",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-2",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Parent",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-3",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "Refugee or immigrant",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-4",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "None of the above",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-5",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            },
+            {
+              "name": "I prefer not to answer",
+              "id": "5b60647c-a38c-4d47-b203-d4fa7008757c_a76e67f9-eeb8-4d06-a9a5-b1596a9726e7-labeled-checkbox-6",
+              "type": "checkbox",
+              "value": "UNCHECKED",
+              "valid": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "submit_clicked",
+      "timestamp": "2026-09-17T20:12:45.089Z",
+      "details": {
+        "timestamp": "2026-09-17T20:12:45.089Z"
+      }
+    },
+    {
+      "step": "test_completed",
+      "timestamp": "2026-09-17T20:13:05.855Z",
+      "details": {
+        "summary": "Form submitted with valid silent reCAPTCHA token, passing automated bot checks.",
+        "challengeAppeared": false,
+        "tokenGeneratedSilently": true,
+        "submittedSuccessfully": false,
+        "currentUrl": "https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586/application",
+        "title": "Full-Stack Engineer @ Kindred"
+      }
+    }
+  ],
+  "screenshots": [
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_01_page_opened.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_02_scrolled_to_form.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_03_resume_uploaded.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_04_resume_autofill_analyzed.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_05_remaining_fields_filled.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_06_pre_submit_audit.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_07_submit_clicked.png",
+    "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/kindred_08_final_outcome.png"
+  ],
+  "finalOutcome": {
+    "summary": "Form submitted with valid silent reCAPTCHA token, passing automated bot checks.",
+    "challengeAppeared": false,
+    "tokenGeneratedSilently": true,
+    "submittedSuccessfully": false,
+    "currentUrl": "https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586/application",
+    "title": "Full-Stack Engineer @ Kindred"
+  },
+  "endTime": "2026-09-17T20:13:05.855Z",
+  "networkAndCostMetrics": {
+    "networkIdentity": "Native Local Residential Network (Mac OS Native ISP)",
+    "totalRequestsInitiated": 54,
+    "requestsAllowed": 44,
+    "requestsBlocked": 10,
+    "blockedBreakdown": {
+      "image": 5,
+      "font": 5,
+      "media": 0,
+      "tracker": 0
+    },
+    "bytesDownloaded": 5510898,
+    "bytesUploaded": 87520,
+    "totalNetDataUsedBytes": 5598418,
+    "totalNetDataUsedMB": "5.339 MB",
+    "estimatedDataSavedMB": "0.525 MB",
+    "estimatedSavingsPercent": "9.0%",
+    "costAt2DollarPerGB": "$0.010428"
+  }
+}

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navbar</title>
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=plein@400,500,600,700&f[]=switzer@400,500,600,700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --font-primary: "Plein", sans-serif;
+      --font-secondary: "Switzer", sans-serif;
+    }
+
+    body {
+      font-family: var(--font-secondary);
+      background: #f5f5f5;
+    }
+
+    /* ── Navbar ─────────────────────────────────────────────── */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      padding: 0 24px;
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    /* ── Logo ───────────────────────────────────────────────── */
+    .logo {
+      font-family: var(--font-primary);
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f172a;
+      text-decoration: none;
+      letter-spacing: -0.3px;
+      white-space: nowrap;
+    }
+
+    /* ── Nav links ──────────────────────────────────────────── */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      list-style: none;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 12px;
+      font-family: var(--font-secondary);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #374151;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.15s, color 0.15s;
+      cursor: pointer;
+      white-space: nowrap;
+      background: none;
+      border: none;
+      font-family: inherit;
+    }
+
+    .nav-link:hover {
+      background: #f3f4f6;
+      color: #0f172a;
+    }
+
+    /* dropdown chevron */
+    .nav-link .chevron {
+      width: 12px;
+      height: 12px;
+      opacity: 0.5;
+      transition: transform 0.2s;
+    }
+
+    .nav-item:hover .chevron,
+    .nav-item:focus-within .chevron {
+      transform: rotate(180deg);
+      opacity: 0.8;
+    }
+
+    /* ── Dropdown ───────────────────────────────────────────── */
+    .dropdown {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 180px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      padding: 6px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-4px);
+      transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+    }
+
+    .nav-item:hover .dropdown,
+    .nav-item:focus-within .dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .dropdown a {
+      display: block;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #374151;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.12s, color 0.12s;
+    }
+
+    .dropdown a:hover {
+      background: #f3f4f6;
+      color: #0f172a;
+    }
+
+    /* ── Right side ─────────────────────────────────────────── */
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .btn-get-started {
+      padding: 7px 16px;
+      font-family: var(--font-secondary);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #fff;
+      background: #0f172a;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s, transform 0.1s;
+      white-space: nowrap;
+    }
+
+    .btn-get-started:hover {
+      background: #1e293b;
+    }
+
+    .btn-get-started:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <!-- Logo -->
+  <a href="#" class="logo">AlteraOS</a>
+
+  <!-- Nav links -->
+  <ul class="nav-links">
+    <!-- Template -->
+    <li class="nav-item">
+      <button class="nav-link">
+        Template
+        <svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="2 4 6 8 10 4"/>
+        </svg>
+      </button>
+      <div class="dropdown">
+        <a href="#">Landing Pages</a>
+        <a href="#">Dashboard</a>
+        <a href="#">Blog</a>
+        <a href="#">Portfolio</a>
+      </div>
+    </li>
+
+    <!-- Platform -->
+    <li class="nav-item">
+      <button class="nav-link">
+        Platform
+        <svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="2 4 6 8 10 4"/>
+        </svg>
+      </button>
+      <div class="dropdown">
+        <a href="#">Overview</a>
+        <a href="#">Features</a>
+        <a href="#">Integrations</a>
+        <a href="#">Security</a>
+      </div>
+    </li>
+
+    <!-- Resources -->
+    <li class="nav-item">
+      <button class="nav-link">
+        Resources
+        <svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="2 4 6 8 10 4"/>
+        </svg>
+      </button>
+      <div class="dropdown">
+        <a href="#">Documentation</a>
+        <a href="#">Blog</a>
+        <a href="#">Changelog</a>
+        <a href="#">Community</a>
+      </div>
+    </li>
+
+    <!-- Company -->
+    <li class="nav-item">
+      <button class="nav-link">
+        Company
+        <svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="2 4 6 8 10 4"/>
+        </svg>
+      </button>
+      <div class="dropdown">
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+      </div>
+    </li>
+
+    <!-- Pricing (no dropdown) -->
+    <li class="nav-item">
+      <a href="#" class="nav-link">Pricing</a>
+    </li>
+  </ul>
+
+  <!-- Right: CTA -->
+  <div class="nav-right">
+    <a href="#" class="btn-get-started">Get Started</a>
+  </div>
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+{
+  "firstName": "Aman",
+  "lastName": "Gupta",
+  "email": "astayuno9540@gmail.com",
+  "phone": "+919990883790",
+  "location": "New Delhi, India",
+  "linkedin": "https://www.linkedin.com/in/aman-gupta-673977414/",
+  "portfolio": "https://noobie-sys.vercel.app",
+  "github": "https://github.com/noobie-sys",
+  "resumePath": "./resume.pdf",
+  "workAuthorization": {
+    "authorized": true,
+    "requiresSponsorship": false
+  },
+  "expectedSalary": "4000",
+  "noticePeriod": "2 weeks",
+  "referralSource": "LinkedIn",
+  "summary": "Full Stack Developer with hands-on experience creating responsive and maintainable web applications. Improved deployment processes through automated workflows and strengthened product quality by revamping user interface frameworks. Known for delivering seamless user experiences and robust backend solutions.",
+  "skills": [
+    "JavaScript/TypeScript",
+    "React",
+    "Next.js",
+    "Golang",
+    "Node.js",
+    "MongoDB",
+    "PostgreSQL",
+    "Electron",
+    "React Native",
+    "Prisma",
+    "Firebase",
+    "TailwindCSS",
+    "OpenAI API",
+    "LLM integration",
+    "Prompt engineering"
+  ],
+  "experience": [
+    {
+      "title": "Full Stack Developer",
+      "company": "Devnity Solution",
+      "period": "Jan 2026 - Present",
+      "highlights": [
+        "Developed and maintained internal ERP modules and client-facing dashboards using React.js and Node.js",
+        "Built and integrated backend APIs to support business workflows and improve system reliability",
+        "Optimized API response performance and reduced frontend load delays"
+      ]
+    },
+    {
+      "title": "Frontend Engineer Intern",
+      "company": "Thero AI",
+      "period": "Mar 2025 - Aug 2025",
+      "highlights": [
+        "Replaced the component library from Material UI to Shadcn UI, improving UI consistency and maintainability",
+        "Developed responsive components using React and HTML"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Indira Gandhi National Open Institute",
+      "degree": "Bachelor, Computer Application",
+      "period": "Aug 2025 - Present"
+    }
+  ],
+  "experienceYears": {
+    "general": 2,
+    "react": 2,
+    "javascript": 2,
+    "typescript": 2,
+    "next.js": 2,
+    "node.js": 1,
+    "golang": 1,
+    "go": 1,
+    "electron": 1,
+    "openai": 1,
+    "llm": 1
+  },
+  "consents": {
+    "privacyPolicy": true,
+    "termsOfService": true
+  }
+}
+

@@ -1,0 +1,12 @@
+# Taste
+- Prefers modular, layered architecture with clear separation of concerns (e.g., detection / extraction / mapping / execution / reporting as separate modules); explicitly wants systems "designed so they can later be expanded". Confidence: 0.9
+- Strongly against hardcoding: inputs, URLs, and data schemas must live in config files / CLI args, separate from logic ("Keep the candidate schema separate from the automation logic", "Do not hardcode the URL"). Confidence: 0.9
+- Prefers robust semantic approaches over brittle implementation details (e.g., label/accessibility-based form discovery over fixed CSS selectors or coordinate clicking); explicitly rejects fragile sequential scripts. Confidence: 0.85
+- Values observability: structured leveled logs, artifacts (screenshots) at defined checkpoints, machine-readable JSON run reports, and explicit status enums for every failure mode. Confidence: 0.85
+- Works in the TypeScript / Node.js ecosystem (Playwright, npm, .ts project layout). Confidence: 0.75
+- Wants safe-by-default behavior: dry-run/preview as the default mode, with destructive or irreversible actions (e.g., form submission) only behind an explicit opt-in flag. Confidence: 0.9
+- Never fabricate or guess missing data; when required information is absent, stop and flag for human review (explicit `needs_review` status) rather than inventing an answer. Confidence: 0.9
+- Expects explicit, graceful degradation: detect blockers (e.g., CAPTCHA/bot challenges) and halt with a clear status instead of attempting workarounds or evasion. Confidence: 0.85
+- Prefers AI used for semantic interpretation at the edges while the core execution stays deterministic; AI should receive structured representations, not raw uncontrolled state. Confidence: 0.75
+- Provides highly detailed specs with explicit IN SCOPE / OUT OF SCOPE lists and expects strict adherence — no scope creep, no unrequested features or integrations. Confidence: 0.85
+- Expects the agent to: inspect the existing repo first, reuse established architecture/package manager, avoid rewriting unrelated code, install only required dependencies, implement incrementally, run tests, and deliver a README with run instructions. Confidence: 0.9

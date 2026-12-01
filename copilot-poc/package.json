@@ -1,0 +1,20 @@
+{
+  "name": "copilot-poc",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test-detection.js",
+    "test:lever": "node lever-ats-poc/apply-job.js",
+    "test:greenhouse": "node greenhouse-ats-poc/apply-job.js",
+    "test:ashby": "node ashby/apply-job.js",
+    "test:all": "node lever-ats-poc/apply-job.js && node greenhouse-ats-poc/apply-job.js && node ashby/apply-job.js",
+    "proxy": "node proxy-server/proxy.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "patchright": "^1.63.0",
+    "playwright": "npm:rebrowser-playwright@^1.52.0",
+    "qrcode-terminal": "^0.12.0",
+    "rebrowser-playwright": "^1.52.0"
+  }
+}

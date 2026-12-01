@@ -1,0 +1,346 @@
+{
+  "job": {
+    "jobId": "6a104e1969bd827926aed632",
+    "title": "Software Engineer, Full Stack (People Innovation)",
+    "company": "Openai",
+    "companySlug": "openai",
+    "location": "United States",
+    "workModel": "Remote",
+    "applyUrl": "https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e/application",
+    "matchRationale": "Direct match for Aman Gupta: Full Stack Engineer role at Openai"
+  },
+  "candidate": {
+    "fullName": "Aman Gupta",
+    "firstName": "Aman",
+    "lastName": "Gupta",
+    "email": "amangupta954055@gmail.com",
+    "phone": "8076469167",
+    "location": "India",
+    "currentCompany": "Devnity Solution",
+    "title": "Full Stack Developer",
+    "linkedIn": "https://www.linkedin.com/in/aman-gupta-673977414/",
+    "github": "https://github.com/noobie-sys",
+    "portfolio": "https://noobie-sys.vercel.app",
+    "website": "https://noobie-sys.vercel.app",
+    "twitter": "https://x.com/amangupta",
+    "pronouns": "He/Him",
+    "compensationExpectations": "$10,000 - $20,000 USD",
+    "resumeFile": "resume.pdf"
+  },
+  "formAudit": {
+    "allRequiredValid": true,
+    "invalidCount": 0,
+    "invalidFields": [],
+    "filledSummary": [
+      {
+        "name": "_systemfield_name",
+        "id": "_systemfield_name",
+        "type": "text",
+        "value": "Aman Gupta",
+        "valid": true
+      },
+      {
+        "name": "_systemfield_email",
+        "id": "_systemfield_email",
+        "type": "email",
+        "value": "amangupta954055@gmail.com",
+        "valid": true
+      },
+      {
+        "name": "1bfe1081-2064-43b5-8351-8a8788313001",
+        "id": "1bfe1081-2064-43b5-8351-8a8788313001",
+        "type": "tel",
+        "value": "8076469167",
+        "valid": true
+      },
+      {
+        "name": "750927b8-3f3a-484e-99b3-faa4f2ddd2ff",
+        "id": "750927b8-3f3a-484e-99b3-faa4f2ddd2ff",
+        "type": "text",
+        "value": "https://www.linkedin.com/in/am",
+        "valid": true
+      },
+      {
+        "name": "",
+        "id": "",
+        "type": "text",
+        "value": "India",
+        "valid": true
+      },
+      {
+        "name": "",
+        "id": "",
+        "type": "text",
+        "value": "02/01/2001",
+        "valid": true
+      },
+      {
+        "name": "8077b143-e659-471e-9476-cc47d0924c0b",
+        "id": "",
+        "type": "checkbox",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "b499576f-6ddc-4230-a6bd-4868269b2fc3",
+        "id": "",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "88e70176-3aa6-423b-b816-363c8de61f38",
+        "id": "88e70176-3aa6-423b-b816-363c8de61f38",
+        "type": "textarea",
+        "value": "Full Stack Developer with 3+ y",
+        "valid": true
+      },
+      {
+        "name": "673d9775-903b-4560-b5e6-e73e08d100b8",
+        "id": "673d9775-903b-4560-b5e6-e73e08d100b8",
+        "type": "text",
+        "value": "80%",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-1",
+        "type": "radio",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-3",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-4",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-5",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_aae92870-22c5-48df-a0d2-3c5a62eb16a6-labeled-radio-6",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "ca81fa36-f1c8-4e58-89d3-3ba02543295a",
+        "id": "ca81fa36-f1c8-4e58-89d3-3ba02543295a",
+        "type": "text",
+        "value": "3",
+        "valid": true
+      },
+      {
+        "name": "San Francisco",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_29be88ae-a9c1-484f-a543-228c4a2eb22f-labeled-checkbox-0",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "New York City",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_29be88ae-a9c1-484f-a543-228c4a2eb22f-labeled-checkbox-1",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Washington DC",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_29be88ae-a9c1-484f-a543-228c4a2eb22f-labeled-checkbox-2",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Seattle",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_29be88ae-a9c1-484f-a543-228c4a2eb22f-labeled-checkbox-3",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "Remote",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_29be88ae-a9c1-484f-a543-228c4a2eb22f-labeled-checkbox-4",
+        "type": "checkbox",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement.",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_a90e16d2-baaf-4c31-b3e5-70b53f261040-labeled-checkbox-0",
+        "type": "checkbox",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "I confirm I have read the above.",
+        "id": "93a6d364-63ce-42d9-ad25-85bad3fde68e_7fe82de7-a1d7-4d8a-95a5-e5cc9adc84ea-labeled-checkbox-0",
+        "type": "checkbox",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "5d55f849-f848-4778-8ecc-4fd274aaa6ee",
+        "id": "",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "1ee5de23-aa4b-41e6-aa2c-3e3d7b79d655",
+        "id": "",
+        "type": "checkbox",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_gender",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_gender-labeled-radio-0",
+        "type": "radio",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_gender",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_gender-labeled-radio-1",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_gender",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_gender-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-1",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-3",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-4",
+        "type": "radio",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-5",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-6",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_race-labeled-radio-7",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_veteran_status",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_veteran_status-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_veteran_status",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_veteran_status-labeled-radio-1",
+        "type": "radio",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_veteran_status",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_veteran_status-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_disability_status",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_disability_status-labeled-radio-0",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_disability_status",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_disability_status-labeled-radio-1",
+        "type": "radio",
+        "value": "CHECKED",
+        "valid": true
+      },
+      {
+        "name": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_disability_status",
+        "id": "9f823909-600e-4250-aec4-2f771793784b__systemfield_eeoc_disability_status-labeled-radio-2",
+        "type": "radio",
+        "value": "UNCHECKED",
+        "valid": true
+      }
+    ]
+  },
+  "screenshot": "/Users/aman/Developer/poc/copilot-poc/ashby/screenshots/openai_06_pre_submit_audit.png"
+}

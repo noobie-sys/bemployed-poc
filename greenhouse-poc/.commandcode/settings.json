@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(./node_modules/.bin/tsc:*)",
+      "Shell(npm:*)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}

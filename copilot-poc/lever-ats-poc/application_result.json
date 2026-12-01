@@ -1,0 +1,374 @@
+{
+  "startTime": "2026-09-20T15:52:04.084Z",
+  "status": "CAPTCHA_CHALLENGE_DISPLAYED",
+  "library": "patchright",
+  "ipConfiguration": {
+    "type": "Direct Native Indian Residential Connection",
+    "hostIp": "183.83.158.230",
+    "isp": "AS18209 Atria Convergence Technologies Ltd. (ACT Fibernet)",
+    "city": "Delhi, India",
+    "protectionMeasures": [
+      "Single execution run (no loops or rapid retry storms)",
+      "Human pacing > 40 seconds (enforced 55-70s flow)",
+      "Natural Bezier curves, micro-pauses, and variable typing delays",
+      "Normal Chrome headed browser with persistent profile & native viewport",
+      "No anomalous resource blocking; standard CSS & page assets preserved"
+    ]
+  },
+  "jobDetails": {
+    "jobId": "6a99ab00040e5c3d07597f85",
+    "title": "Software Engineer (Web Developer)",
+    "company": "Dutch",
+    "location": "United States",
+    "workModel": "Remote",
+    "applyUrl": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+    "matchRationale": "Direct match for Aman Gupta: Full Stack Web Developer with React, TypeScript, and Node.js skills"
+  },
+  "candidateDetails": {
+    "fullName": "Aman Gupta",
+    "email": "amangupta954055@gmail.com",
+    "phone": "8076469167",
+    "locationQuery": "New Delhi",
+    "currentCompany": "Devnity Solution",
+    "title": "Full Stack Developer",
+    "linkedIn": "https://www.linkedin.com/in/aman-gupta-673977414/",
+    "twitter": "https://x.com/amangupta",
+    "github": "https://github.com/noobie-sys",
+    "portfolio": "https://noobie-sys.vercel.app",
+    "otherWebsite": "https://lyncflow.vercel.app/",
+    "workAuthUS": "No",
+    "requireSponsorshipUS": "Yes",
+    "gender": "Male",
+    "race": "Asian (Not Hispanic or Latino)",
+    "veteran": "I am not a veteran",
+    "resumeFile": "resume.pdf"
+  },
+  "fingerprintChecks": {
+    "webdriver": false,
+    "hasChrome": true,
+    "pluginsLength": 5,
+    "pwInitScripts": false,
+    "hasHcaptcha": false,
+    "innerWidth": 1440,
+    "innerHeight": 757,
+    "outerWidth": 1440,
+    "outerHeight": 900
+  },
+  "timingMetrics": {
+    "pageOpenDurationMs": 5947,
+    "readingDwellDurationMs": 1482,
+    "formFillingDurationMs": 10105,
+    "preSubmitReviewDurationMs": 644,
+    "totalElapsedBeforeSubmitSeconds": 35.017
+  },
+  "captchaDetection": {
+    "beforeSubmit": {
+      "context": "pre_submit",
+      "timestamp": "2026-09-20T15:52:39.201Z",
+      "recaptchaDetected": false,
+      "hcaptchaDetected": true,
+      "turnstileDetected": false,
+      "activeModalChallenge": false,
+      "details": {
+        "recaptchaFrames": [],
+        "hcaptchaFrames": [
+          {
+            "index": 1,
+            "src": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en",
+            "title": "Widget containing checkbox for hCaptcha security challenge",
+            "width": 1425,
+            "height": 757,
+            "computedVisibility": "hidden",
+            "computedDisplay": "block",
+            "visible": false
+          },
+          {
+            "index": 2,
+            "src": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en",
+            "title": "Widget containing checkbox for hCaptcha security challenge",
+            "width": 1425,
+            "height": 757,
+            "computedVisibility": "hidden",
+            "computedDisplay": "block",
+            "visible": false
+          }
+        ],
+        "turnstileFrames": [],
+        "challengeContainers": [
+          {
+            "selector": ".h-captcha",
+            "siteKey": "e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+            "hasValue": false,
+            "valueLength": 0
+          },
+          {
+            "selector": "[data-sitekey]",
+            "siteKey": "e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+            "hasValue": false,
+            "valueLength": 0
+          },
+          {
+            "selector": "#hcaptchaResponseInput",
+            "siteKey": null,
+            "hasValue": false,
+            "valueLength": 0
+          }
+        ],
+        "tokens": {}
+      }
+    },
+    "afterSubmit": {
+      "context": "post_submit_sec_7",
+      "timestamp": "2026-09-20T15:52:41.323Z",
+      "recaptchaDetected": false,
+      "hcaptchaDetected": true,
+      "turnstileDetected": false,
+      "activeModalChallenge": true,
+      "details": {
+        "recaptchaFrames": [],
+        "hcaptchaFrames": [
+          {
+            "index": 1,
+            "src": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en",
+            "title": "Widget containing checkbox for hCaptcha security challenge",
+            "width": 1425,
+            "height": 757,
+            "computedVisibility": "hidden",
+            "computedDisplay": "block",
+            "visible": false
+          },
+          {
+            "index": 2,
+            "src": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en",
+            "title": "Widget containing checkbox for hCaptcha security challenge",
+            "width": 1425,
+            "height": 757,
+            "computedVisibility": "visible",
+            "computedDisplay": "block",
+            "visible": true
+          }
+        ],
+        "turnstileFrames": [],
+        "challengeContainers": [
+          {
+            "selector": ".h-captcha",
+            "siteKey": "e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+            "hasValue": false,
+            "valueLength": 0
+          },
+          {
+            "selector": "[data-sitekey]",
+            "siteKey": "e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+            "hasValue": false,
+            "valueLength": 0
+          },
+          {
+            "selector": "#hcaptchaResponseInput",
+            "siteKey": null,
+            "hasValue": false,
+            "valueLength": 0
+          }
+        ],
+        "tokens": {}
+      }
+    },
+    "challengeAppeared": true,
+    "tokenGeneratedSilently": false
+  },
+  "captchaDiagnosticAnalysis": {
+    "detectedProviders": [
+      "hCaptcha"
+    ],
+    "hcaptchaDetails": {
+      "checkSiteConfigFound": true,
+      "checkSiteConfigPass": true,
+      "challengeConfigured": "hsw",
+      "getCaptchaFound": true,
+      "getCaptchaRequestType": null,
+      "silentTokenGranted": false,
+      "motionDataPresent": false
+    },
+    "cloudflareDetails": {
+      "rayId": null,
+      "challengePlatformDetected": false,
+      "cfMitigated": null
+    },
+    "rootCauseReasoning": []
+  },
+  "steps": [
+    {
+      "step": "browser_launched",
+      "elapsedSeconds": "8.6s",
+      "timestamp": "2026-09-20T15:52:12.720Z",
+      "details": {
+        "channel": "chrome",
+        "headless": false,
+        "connection": "Direct Native Indian Residential (183.83.158.230, ACT Fibernet Delhi)"
+      }
+    },
+    {
+      "step": "page_opened",
+      "elapsedSeconds": "17.6s",
+      "timestamp": "2026-09-20T15:52:21.702Z",
+      "details": {
+        "title": "Dutch - Software Engineer (Web Developer)",
+        "url": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply"
+      }
+    },
+    {
+      "step": "scrolled_to_form",
+      "elapsedSeconds": "19.2s",
+      "timestamp": "2026-09-20T15:52:23.310Z",
+      "details": {
+        "scrollY": 620
+      }
+    },
+    {
+      "step": "resume_parsed_and_verified",
+      "elapsedSeconds": "24.0s",
+      "timestamp": "2026-09-20T15:52:28.056Z",
+      "details": {
+        "name": "",
+        "email": "",
+        "phone": "",
+        "company": ""
+      }
+    },
+    {
+      "step": "all_fields_populated",
+      "elapsedSeconds": "34.4s",
+      "timestamp": "2026-09-20T15:52:38.457Z",
+      "details": {
+        "timestamp": "2026-09-20T15:52:38.457Z"
+      }
+    },
+    {
+      "step": "pre_submit_audit",
+      "elapsedSeconds": "35.1s",
+      "timestamp": "2026-09-20T15:52:39.204Z",
+      "details": {
+        "preSubmitCaptcha": {
+          "context": "pre_submit",
+          "timestamp": "2026-09-20T15:52:39.201Z",
+          "recaptchaDetected": false,
+          "hcaptchaDetected": true,
+          "turnstileDetected": false,
+          "activeModalChallenge": false,
+          "details": {
+            "recaptchaFrames": [],
+            "hcaptchaFrames": [
+              {
+                "index": 1,
+                "src": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en",
+                "title": "Widget containing checkbox for hCaptcha security challenge",
+                "width": 1425,
+                "height": 757,
+                "computedVisibility": "hidden",
+                "computedDisplay": "block",
+                "visible": false
+              },
+              {
+                "index": 2,
+                "src": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html#frame=en",
+                "title": "Widget containing checkbox for hCaptcha security challenge",
+                "width": 1425,
+                "height": 757,
+                "computedVisibility": "hidden",
+                "computedDisplay": "block",
+                "visible": false
+              }
+            ],
+            "turnstileFrames": [],
+            "challengeContainers": [
+              {
+                "selector": ".h-captcha",
+                "siteKey": "e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+                "hasValue": false,
+                "valueLength": 0
+              },
+              {
+                "selector": "[data-sitekey]",
+                "siteKey": "e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+                "hasValue": false,
+                "valueLength": 0
+              },
+              {
+                "selector": "#hcaptchaResponseInput",
+                "siteKey": null,
+                "hasValue": false,
+                "valueLength": 0
+              }
+            ],
+            "tokens": {}
+          }
+        },
+        "formValidation": {
+          "formValid": true,
+          "invalidCount": 0,
+          "invalidFields": [],
+          "nameVal": "Aman Gupta",
+          "emailVal": "amangupta954055@gmail.com",
+          "phoneVal": "8076469167",
+          "locationVal": "New Delhi, Delhi, IND",
+          "selectedLocationVal": "{\"name\":\"New Delhi, Delhi, IND\",\"id\":\"498e47eb8e7601235a9e274f0cb69cee6705cfe0\"}",
+          "orgVal": "Devnity Solution",
+          "linkedinVal": "https://www.linkedin.com/in/aman-gupta-673977414/",
+          "githubVal": "https://github.com/noobie-sys",
+          "hTokenVal": null
+        }
+      }
+    },
+    {
+      "step": "submit_clicked",
+      "elapsedSeconds": "35.7s",
+      "timestamp": "2026-09-20T15:52:39.772Z",
+      "details": {
+        "timestamp": "2026-09-20T15:52:39.772Z"
+      }
+    },
+    {
+      "step": "test_completed",
+      "elapsedSeconds": "62.0s",
+      "timestamp": "2026-09-20T15:53:06.130Z",
+      "details": {
+        "summary": "Interactive visual CAPTCHA challenge appeared.",
+        "challengeAppeared": true,
+        "tokenGeneratedSilently": false,
+        "submittedSuccessfully": false,
+        "currentUrl": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+        "title": "Dutch - Software Engineer (Web Developer)",
+        "totalDurationSeconds": "62.0"
+      }
+    }
+  ],
+  "screenshots": [
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/01_page_opened.png",
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/02_scrolled_to_form.png",
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/03_resume_uploaded.png",
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/05_all_fields_filled.png",
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/06_ready_to_submit.png",
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/07_submit_clicked.png",
+    "/Users/aman/Developer/poc/copilot-poc/lever-ats-poc/screenshots/08_final_outcome.png"
+  ],
+  "finalOutcome": {
+    "summary": "Interactive visual CAPTCHA challenge appeared.",
+    "challengeAppeared": true,
+    "tokenGeneratedSilently": false,
+    "submittedSuccessfully": false,
+    "currentUrl": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+    "title": "Dutch - Software Engineer (Web Developer)",
+    "totalDurationSeconds": "62.0"
+  },
+  "endTime": "2026-09-20T15:53:06.130Z",
+  "networkMetrics": {
+    "connectionType": "Direct Native Indian Residential Connection",
+    "ip": "183.83.158.230",
+    "isp": "AS18209 Atria Convergence Technologies Ltd. (Delhi, India)",
+    "totalRequestsInitiated": 75,
+    "requestsAllowed": 74,
+    "requestsBlocked": 1,
+    "bytesDownloaded": 8559626,
+    "bytesUploaded": 68582,
+    "totalNetDataUsedMB": "8.229 MB"
+  }
+}

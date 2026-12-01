@@ -1,0 +1,1158 @@
+[
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:12.801Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.364Z",
+    "method": "GET",
+    "url": "https://js.hcaptcha.com/1/secure-api.js?host=jobs.lever.co&onload=onLoad",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "referer": "https://jobs.lever.co/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.369Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/img/lever-logo-refresh.svg",
+    "resourceType": "image",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.369Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/bug-snag.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.369Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/jquery-3.6.1.min.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.369Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/awliUtil.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.369Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/awliV3.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.370Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/parseResume.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.370Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/application.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.370Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/debounce.min.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.370Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/js/retrieveLocations.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.405Z",
+    "method": "GET",
+    "url": "https://cdn.lever.co/fonts/Lato2/Lato-Regular.ttf",
+    "resourceType": "font",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://jobs.lever.co",
+      "referer": "https://jobs.lever.co/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:15.445Z",
+    "method": "GET",
+    "url": "https://cdn.lever.co/fonts/Lato2/Lato-Bold.ttf",
+    "resourceType": "font",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://jobs.lever.co",
+      "referer": "https://jobs.lever.co/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:18.074Z",
+    "url": "https://js.hcaptcha.com/1/secure-api.js?host=jobs.lever.co&onload=onLoad",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "content-encoding": "br",
+      "cf-cache-status": "HIT",
+      "etag": "W/\"67d0d22466cb528e96c15f4698470a60\"",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:17 GMT",
+      "content-type": "application/javascript",
+      "vary": "Origin, accept-encoding",
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "max-age=300",
+      "connection": "keep-alive",
+      "cross-origin-resource-policy": "cross-origin",
+      "cf-ray": "a3e1ff16bdd9e41a-LAX",
+      "access-control-allow-origin": "*",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v; HttpOnly; SameSite=None; Secure; Path=/; Domain=hcaptcha.com; Expires=Sun, 20 Sep 2026 16:22:17 GMT"
+    },
+    "body": "/* { \"version\": \"1\", \"hash\": \"MEUCIQDmZhxCOGNXhoox88ykeE1eku42BiOMeJvLnFgFlDxS2wIgYIs3TCvGZcpUHrM0JjIqWl3QLRMiPFDO1T/6AAmQxNs=\" } */\n/* V:c881d6344a97750d1a05f8656dbe482a70ad153a https://hcaptcha.com/license */\n!function(){\"use strict\";function e(e){var t=this.constructor;return this.then((function(n){return t.resolve(e()).then((function(){return n}))}),(function(n){return t.resolve(e()).then((function(){return t.reject(n)}))}))}function t(e){return new this((function(t,n){if(!e||\"undefined\"==typeof e.length)return n(new TypeError(typeof e+\" \"+e+\" is not iterable(cannot read property Symbol(Symbol.iterator))\"));var r=Array.prototype.slice.call(e);if(0===r.length)return t([]);var o=r.length;function i(e,n){if(n&&(\"object\"==typeof n||\"function\"==typeof n)){var a=n.then;if(\"function\"==typeof a)return void a.call(n,(function(t){i(e,t)}),(function(n){r[e]={status:\"rejected\",reason:n},0==--o&&t(r)}))}r[e]={status:\"fulfilled\",value:n},0==--o&&t(r)}for(var a=0;a<r.length;a++)i(a,r[a])}))}var n...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:18.703Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=KFlUUkxcrrco1G0RfQCcjIVOscggAOXcsjPpeTbr6o0-1789919533.9463942-1.0.1.1-SZTCsyxCMEJSpGu3ZW2NYn7xpAujEek83CfQyPZPnhoXMZx2CTKMGYa.Ar28u27_m8ZKJ3qXmNEyD72n.oLcEnYjkFYqJ0y3bNuD79L_MM6CXJMM8R9ZMl8_Ep5CT3A.",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:18.725Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://jobs.lever.co/",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:18.733Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://jobs.lever.co/",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:19.763Z",
+    "method": "POST",
+    "url": "https://jobs.lever.co/cdn-cgi/challenge-platform/h/g/jsd/oneshot/330e41bb475c/0.6941029713136259:1789917012:oT9e1wTXEkWdQ84DlyyJspNvsBu3INxHIKBfvHE8muE/a3e1feff2f47fca7",
+    "resourceType": "xhr",
+    "headers": {
+      "accept": "*/*",
+      "content-type": "text/plain;charset=UTF-8",
+      "cookie": "cf_clearance=OgMlDb39xXpuEYzaQxUm9Bbz_n6YTRfsAebm6P_cwE0-1789896512-1.2.1.1-7Aoy4lKifaIzF.OHmuv.OdG7E8ZRhmTMZfH4aYxW9fmHYGHO3xesiwl6FuYvZ5SsI4w55cmCfUc3lmdHzD2zLT2zaF_uGKaVr0CnCG.gjPlliJMiXiRq1tIEpWfymaA3e9KE30d4_Jr9urRSYj4BRZN6rvqsqEgpyNq2.nN9KSzE42_BYrz5z2O7qcftLseMr9rV9yJVXg.iPywaJnrVROeMQ_DYbur0Wng7.13oMaCQ77nAMcvd7S4nN2bGDMH9WfBSVNYVGGQ1pgXsE70YR4CmDPYpu7scKdyfUtsNgNQKb9GIW6R51LT66DXs_eexpl_7CGhF9Es6a7vA6444xsYOrVxtfA2hosEq29w2OiI; __cf_bm=fJ.vtIt7mkXS0ikrT2..5VXz9gHqLzWVxzNdzc6YIlI-1789919539.189923-1.0.1.1-7or.DM2LxNT74CKlgb8VC0O8Oq.hDI8dSFhfwskYFHdqXbsr8kpVGNVx2lMK36NPwTHmqjCLi9gL.cmch0SIp4PTCB8nBxaT05pxgr8Gakdv7lKhU0a.7ZfPM0o.XXNf",
+      "origin": "https://jobs.lever.co",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": "3vZgWZ1lPnUHEYZE05RkYDTzOXl7nItI3uF4kxs2-9VGvdpJY9BG29FADvr-rwsBY3BkgycLYVdYvSRHTq5Qm1YMLk7uFrwt-l+HqAv5z$CAJ-DCEkQc1HXkjbpRxpP$BRehkgW9PxPKA9Wjx4oIUnM1BT7I0NMkPEbY2cWb5m$vGMKVMOAp1tuYb2C$qtMfd-yjUTmJEro-69XbGh97UknrYxUHtqsR5UYjyq9$7j$2kuKxulgB036GetaT34sM6vk6bk73wbcgMVqpG$1dGw9NanFbZUR1MX3wqlr6tlBwPy1X9tHiQUJd0NKxa-l4++QAJ1ZT+5VLf+yZYC-fFp0ZD+pteg$x+pPg5NqRqxsjqOHmaIOxRydj+3amaTwb9jFtJI0Xo9uthhMIct67sywTDBoFDeQWojQpGzDrOMdGEiZQR6mOGkp7+TN+UX4YtBup6o9AEhyNOua$9lWxIfAk$zOPl7RtIPj+WZaW7CCVQSuqn2pN...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:19.886Z",
+    "method": "GET",
+    "url": "https://js.hcaptcha.com/1/api.js?host=jobs.lever.co&se=c881d6344a97750d1a05f8656dbe482a70ad153a&onload=_onLoad",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:19.888Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=3600",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a3e1ff2358876387-LAX",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/html",
+      "date": "Sun, 20 Sep 2026 15:52:19 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "<!DOCTYPE html>\n<html lang=\"en\" data-id=\"hcaptcha-frame-c881d6344a97750d1a05f8656dbe482a70ad153a\">\n<head>\n    <title>hCaptcha</title>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"object-src 'none'; base-uri 'self'; script-src 'self' https: 'unsafe-eval' 'sha256-2sbnS/vch8/rO5CsAhRkymyzi5qejGnUcSvQCXiCWxU=';\">\n    <style type=\"text/css\">*{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}body,html{margin:0;padding:0;font-family:helvetica,arial,sans-serif;overflow:hidden;height:100%;width:100%}:focus{outline:0}.no-selection{-webkit-touch-callout:none;-webkit-user-select:none;-khtml-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}</style>\n</head>\n<body class=\"no-selection\">\n    <script type=\"text/javascript\">/* { \"version\": \"1\", \"hash\": \"MEUCIAIhEJlA4MB9ibVLsnyiBJkJg2j38u7faWBjUHyyxExeAiEA0C8s/tGzv0M+6O/7PMMC2OYVKAU5vdouW9ENPNq/zVI=\" } */\n/*...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:20.419Z",
+    "method": "GET",
+    "url": "https://js.hcaptcha.com/1/api.js?host=jobs.lever.co&se=c881d6344a97750d1a05f8656dbe482a70ad153a&onload=_onLoad",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:20.423Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=3600",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a3e1ff237da9d829-LAX",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/html",
+      "date": "Sun, 20 Sep 2026 15:52:19 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "<!DOCTYPE html>\n<html lang=\"en\" data-id=\"hcaptcha-frame-c881d6344a97750d1a05f8656dbe482a70ad153a\">\n<head>\n    <title>hCaptcha</title>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"object-src 'none'; base-uri 'self'; script-src 'self' https: 'unsafe-eval' 'sha256-2sbnS/vch8/rO5CsAhRkymyzi5qejGnUcSvQCXiCWxU=';\">\n    <style type=\"text/css\">*{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}body,html{margin:0;padding:0;font-family:helvetica,arial,sans-serif;overflow:hidden;height:100%;width:100%}:focus{outline:0}.no-selection{-webkit-touch-callout:none;-webkit-user-select:none;-khtml-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}</style>\n</head>\n<body class=\"no-selection\">\n    <script type=\"text/javascript\">/* { \"version\": \"1\", \"hash\": \"MEUCIAIhEJlA4MB9ibVLsnyiBJkJg2j38u7faWBjUHyyxExeAiEA0C8s/tGzv0M+6O/7PMMC2OYVKAU5vdouW9ENPNq/zVI=\" } */\n/*...[truncated]"
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:20.642Z",
+    "url": "https://jobs.lever.co/cdn-cgi/challenge-platform/h/g/jsd/oneshot/330e41bb475c/0.6941029713136259:1789917012:oT9e1wTXEkWdQ84DlyyJspNvsBu3INxHIKBfvHE8muE/a3e1feff2f47fca7",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "timing-allow-origin": "https://jobs.lever.co",
+      "connection": "keep-alive",
+      "cf-ray": "a3e1ff287865cb7e-LAX",
+      "content-length": "0",
+      "cf-chl-out-s": "48Ml/LG+8agzOJ4FLcw8RQ==$anY/Fl3JkFKoo4bcFp/FeQ==",
+      "date": "Sun, 20 Sep 2026 15:52:20 GMT",
+      "content-type": "text/plain; charset=UTF-8",
+      "server": "cloudflare",
+      "set-cookie": "cf_clearance=1jDrstwtp2B7Z8PbLACROejbFUyKkj63oNF48OKWurQ-1789919540-1.2.1.1-0R8BKZRh5Alg4zR.SSEEgYufzqIY7YfPfnXUVByfbQvyrJMRRpi4aHiNbigo2qoe_L0MM9XGgoCH._A3UL8k0liZIAlkC_yO0CPZEmgvZIzH7EjelKga0BLpN8EZA0hEf6_kzW.4Dy54wBx4wOKZsNlLfZ9o2JDLt3WhvKuu.MKhXuxEBXVHD.dHIikbCdNu29kQGu6TJO3SFsaH.mKVYmqCRmX2BAyP_1TQlehofXfXg2oF_d1d8tx6MZBmncrBmAgYjSYQh_VQeDLJVrNClvOvtvX7E.5Hz0uU4dY9QOqPrS69_9GQbs1d9dcGEdtEoCB2V5gQ_umHubr1.aLAK620HSJ2FxLi58SJ6x3DfQ8; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=lever.co; Expires=Mon, 20 Sep 2027 15:52:20 GMT\n__cf_bm=BT_yjJ.OHN2Hmc4LPUuStw5pfJnKi5rvBI69BM1785Y-1789919540.5618997-1.0.1.1-XCxv0y5WIyGp6iK5Fdk.yBa3lxz1_uSb5UoPyxYkgE8jbXuQGPi56Hu7T6r4B7b9Ur7SS4_EZPaukLtYveUxpjbebaOg5y4ahVL06Fesyl5fXGlfgjYPtpr__XEt5v8E; HttpOnly; SameSite=None; Secure; Path=/; Domain=lever.co; Expires=Sun, 20 Sep 2026 16:22:20 GMT"
+    },
+    "body": ""
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:21.068Z",
+    "url": "https://js.hcaptcha.com/1/api.js?host=jobs.lever.co&se=c881d6344a97750d1a05f8656dbe482a70ad153a&onload=_onLoad",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "content-encoding": "br",
+      "cf-cache-status": "HIT",
+      "etag": "W/\"f9f88056e13e1ec476d72bb5a82cb73d\"",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:20 GMT",
+      "content-type": "application/javascript",
+      "vary": "Origin, accept-encoding",
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "max-age=300",
+      "connection": "keep-alive",
+      "cross-origin-resource-policy": "cross-origin",
+      "cf-ray": "a3e1ff258e81e41a-LAX",
+      "access-control-allow-origin": "*",
+      "server": "cloudflare"
+    },
+    "body": "/* { \"version\": \"1\", \"hash\": \"MEQCIHW9BkRXwGYNLtqHNmWpzkFBfRecBMBOn5yzRDkCxibrAiABVC5R60L2JOx/GDDFkYK3h6FF02o/d7GWMR2+t+t36A==\" } */\n/* https://hcaptcha.com/license */\n!function(){\"use strict\";function e(e){var t=this.constructor;return this.then((function(n){return t.resolve(e()).then((function(){return n}))}),(function(n){return t.resolve(e()).then((function(){return t.reject(n)}))}))}function t(e){return new this((function(t,n){if(!e||\"undefined\"==typeof e.length)return n(new TypeError(typeof e+\" \"+e+\" is not iterable(cannot read property Symbol(Symbol.iterator))\"));var r=Array.prototype.slice.call(e);if(0===r.length)return t([]);var i=r.length;function o(e,n){if(n&&(\"object\"==typeof n||\"function\"==typeof n)){var a=n.then;if(\"function\"==typeof a)return void a.call(n,(function(t){o(e,t)}),(function(n){r[e]={status:\"rejected\",reason:n},0==--i&&t(r)}))}r[e]={status:\"fulfilled\",value:n},0==--i&&t(r)}for(var a=0;a<r.length;a++)o(a,r[a])}))}var n=setTimeout,r=\"undefined\"!=typeof setImmedi...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:21.071Z",
+    "method": "GET",
+    "url": "https://8cac7a00192e.w.hcaptcha.com/logo.png",
+    "resourceType": "fetch",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:21.081Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:21.084Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:22.216Z",
+    "url": "https://js.hcaptcha.com/1/api.js?host=jobs.lever.co&se=c881d6344a97750d1a05f8656dbe482a70ad153a&onload=_onLoad",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "content-encoding": "br",
+      "cf-cache-status": "HIT",
+      "etag": "W/\"f9f88056e13e1ec476d72bb5a82cb73d\"",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:21 GMT",
+      "content-type": "application/javascript",
+      "vary": "Origin, accept-encoding",
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "max-age=300",
+      "connection": "keep-alive",
+      "cross-origin-resource-policy": "cross-origin",
+      "cf-ray": "a3e1ff2c492ddb59-LAX",
+      "access-control-allow-origin": "*",
+      "server": "cloudflare"
+    },
+    "body": "/* { \"version\": \"1\", \"hash\": \"MEQCIHW9BkRXwGYNLtqHNmWpzkFBfRecBMBOn5yzRDkCxibrAiABVC5R60L2JOx/GDDFkYK3h6FF02o/d7GWMR2+t+t36A==\" } */\n/* https://hcaptcha.com/license */\n!function(){\"use strict\";function e(e){var t=this.constructor;return this.then((function(n){return t.resolve(e()).then((function(){return n}))}),(function(n){return t.resolve(e()).then((function(){return t.reject(n)}))}))}function t(e){return new this((function(t,n){if(!e||\"undefined\"==typeof e.length)return n(new TypeError(typeof e+\" \"+e+\" is not iterable(cannot read property Symbol(Symbol.iterator))\"));var r=Array.prototype.slice.call(e);if(0===r.length)return t([]);var i=r.length;function o(e,n){if(n&&(\"object\"==typeof n||\"function\"==typeof n)){var a=n.then;if(\"function\"==typeof a)return void a.call(n,(function(t){o(e,t)}),(function(n){r[e]={status:\"rejected\",reason:n},0==--i&&t(r)}))}r[e]={status:\"fulfilled\",value:n},0==--i&&t(r)}for(var a=0;a<r.length;a++)o(a,r[a])}))}var n=setTimeout,r=\"undefined\"!=typeof setImmedi...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:22.218Z",
+    "method": "GET",
+    "url": "https://1bb69db4cbbc.w.hcaptcha.com/logo.png",
+    "resourceType": "fetch",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:22.222Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:22.222Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "resourceType": "document",
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha-enclave.html",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:22.226Z",
+    "url": "https://8cac7a00192e.w.hcaptcha.com/logo.png",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "cache-control": "no-store, no-cache, must-revalidate, proxy-revalidate",
+      "timing-allow-origin": "*",
+      "cf-bgj": "imgq:15",
+      "pragma": "no-cache",
+      "connection": "keep-alive",
+      "cf-ray": "a3e1ff324ab9cbac-LAX",
+      "expires": "0",
+      "access-control-allow-origin": "*",
+      "cf-polished": "qual=15, origSize=85005",
+      "content-length": "2593",
+      "date": "Sun, 20 Sep 2026 15:52:22 GMT",
+      "content-type": "image/png",
+      "vary": "*",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=X08CtherfySFvqSFNoYeIUlLXHeuxR2L19.iBeuveWw-1789919542.1265287-1.0.1.1-Gm.WVHSzTCGGI_oXtdZ8_.E8zaZ.eM.5DqrPlBLwX_7L7BpSYVFC3kFrXtC288a157x1VvO0xPGX9zYryK4a1zQbUrEvL3nY1KCcehzEt3jhYuFBeUs52K2G0L_pKKuL; HttpOnly; SameSite=None; Secure; Path=/; Domain=w.hcaptcha.com; Expires=Sun, 20 Sep 2026 16:22:22 GMT"
+    },
+    "body": ""
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:22.768Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=3600",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a3e1ff2d09e16387-LAX",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-security-policy": "report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=csp1;",
+      "content-type": "text/html",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 20 Sep 2026 15:52:21 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "<!DOCTYPE html>\n<html lang=\"en\" data-id=\"hcaptcha-frame-c881d6344a97750d1a05f8656dbe482a70ad153a\">\n<head>\n    <title>hCaptcha</title>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"object-src 'none'; base-uri 'self'; worker-src blob:; script-src 'self' 'unsafe-eval' 'sha256-dW4mxJPnRb5urOrg2ivC7LYczGiM6spydj9zQIizLzM=';\">\n    <style type=\"text/css\">*{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}body,html{margin:0;padding:0;font-family:-apple-system,system-ui,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,\"Helvetica Neue\",Arial,sans-serif;overflow:hidden;height:100%;width:100%;background-color:rgba(255,255,255,0);background-color:transparent}fieldset{margin:0;padding:15px 20px;border:none}button:focus,input:focus,select:focus,textarea:focus{outline:0}:focus{border:none;outline:0}textarea{border:none;overflow:auto;outline:0;-webkit-box-shadow:none;-moz-box-shado...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:22.794Z",
+    "method": "GET",
+    "url": "https://cab05644ddf3.w.hcaptcha.com/logo.png",
+    "resourceType": "fetch",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:22.796Z",
+    "method": "POST",
+    "url": "https://api.hcaptcha.com/checksiteconfig?v=c881d6344a97750d1a05f8656dbe482a70ad153a&host=jobs.lever.co&sitekey=e33f87f8-88ec-4e1a-9a13-df9bbb1d8120&sc=1&swa=1&spst=1&se=c881d6344a97750d1a05f8656dbe482a70ad153a",
+    "resourceType": "xhr",
+    "headers": {
+      "accept": "application/json",
+      "content-type": "text/plain",
+      "cookie": "hmt_id=e8e1de4a-224d-4cbd-ae41-4fdd368eb5bc; __cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:22.819Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=3600",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a3e1ff2d0f5dd829-LAX",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-security-policy": "report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=csp1;",
+      "content-type": "text/html",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 20 Sep 2026 15:52:21 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "<!DOCTYPE html>\n<html lang=\"en\" data-id=\"hcaptcha-frame-c881d6344a97750d1a05f8656dbe482a70ad153a\">\n<head>\n    <title>hCaptcha</title>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"object-src 'none'; base-uri 'self'; worker-src blob:; script-src 'self' 'unsafe-eval' 'sha256-dW4mxJPnRb5urOrg2ivC7LYczGiM6spydj9zQIizLzM=';\">\n    <style type=\"text/css\">*{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}body,html{margin:0;padding:0;font-family:-apple-system,system-ui,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,\"Helvetica Neue\",Arial,sans-serif;overflow:hidden;height:100%;width:100%;background-color:rgba(255,255,255,0);background-color:transparent}fieldset{margin:0;padding:15px 20px;border:none}button:focus,input:focus,select:focus,textarea:focus{outline:0}:focus{border:none;outline:0}textarea{border:none;overflow:auto;outline:0;-webkit-box-shadow:none;-moz-box-shado...[truncated]"
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:23.350Z",
+    "url": "https://1bb69db4cbbc.w.hcaptcha.com/logo.png",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "cache-control": "no-store, no-cache, must-revalidate, proxy-revalidate",
+      "timing-allow-origin": "*",
+      "cf-bgj": "imgq:15",
+      "pragma": "no-cache",
+      "connection": "keep-alive",
+      "cf-ray": "a3e1ff397fe723d1-LAX",
+      "expires": "0",
+      "access-control-allow-origin": "*",
+      "cf-polished": "qual=15, origSize=85005",
+      "content-length": "2593",
+      "date": "Sun, 20 Sep 2026 15:52:23 GMT",
+      "content-type": "image/png",
+      "vary": "*",
+      "server": "cloudflare",
+      "set-cookie": "__cf_bm=uYhpXTeLI_1U.tu3zFVsFSnAAsprWv5oOzWCOZUSYjc-1789919543.2710404-1.0.1.1-j4vI7WinKMfyHy6s.YiCbCPXCNnozrxsg2pe11TLsJYXM2erWgkfOYZD6gjH5aTRbvCCOFDvwXRm18ja.BMNK4bX_KT90TOYG.JXJxhIXg915Zsq_zQgTj1zSVM7LNbL; HttpOnly; SameSite=None; Secure; Path=/; Domain=w.hcaptcha.com; Expires=Sun, 20 Sep 2026 16:22:23 GMT"
+    },
+    "body": ""
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:23.782Z",
+    "method": "POST",
+    "url": "https://jobs.lever.co/parseResume",
+    "resourceType": "xhr",
+    "headers": {
+      "accept": "*/*",
+      "content-type": "multipart/form-data; boundary=----WebKitFormBoundaryBXQkEdbwsokFKiBu",
+      "cookie": "cf_clearance=1jDrstwtp2B7Z8PbLACROejbFUyKkj63oNF48OKWurQ-1789919540-1.2.1.1-0R8BKZRh5Alg4zR.SSEEgYufzqIY7YfPfnXUVByfbQvyrJMRRpi4aHiNbigo2qoe_L0MM9XGgoCH._A3UL8k0liZIAlkC_yO0CPZEmgvZIzH7EjelKga0BLpN8EZA0hEf6_kzW.4Dy54wBx4wOKZsNlLfZ9o2JDLt3WhvKuu.MKhXuxEBXVHD.dHIikbCdNu29kQGu6TJO3SFsaH.mKVYmqCRmX2BAyP_1TQlehofXfXg2oF_d1d8tx6MZBmncrBmAgYjSYQh_VQeDLJVrNClvOvtvX7E.5Hz0uU4dY9QOqPrS69_9GQbs1d9dcGEdtEoCB2V5gQ_umHubr1.aLAK620HSJ2FxLi58SJ6x3DfQ8; __cf_bm=BT_yjJ.OHN2Hmc4LPUuStw5pfJnKi5rvBI69BM1785Y-1789919540.5618997-1.0.1.1-XCxv0y5WIyGp6iK5Fdk.yBa3lxz1_uSb5UoPyxYkgE8jbXuQGPi56Hu7T6r4B7b9Ur7SS4_EZPaukLtYveUxpjbebaOg5y4ahVL06Fesyl5fXGlfgjYPtpr__XEt5v8E",
+      "origin": "https://jobs.lever.co",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": "------WebKitFormBoundaryBXQkEdbwsokFKiBu\r\nContent-Disposition: form-data; name=\"resume\"; filename=\"resume.pdf\"\r\nContent-Type: application/pdf\r\n\r\n\r\n------WebKitFormBoundaryBXQkEdbwsokFKiBu\r\nContent-Disposition: form-data; name=\"accountId\"\r\n\r\n471e1ef3-6cc6-4a8c-b7cf-1327c0b66a77\r\n------WebKitFormBoundaryBXQkEdbwsokFKiBu--\r\n"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:24.215Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/c/8a340d52fb15c2e6bf3bb38289c85a98a7ca05007e57ca872754cfb2c1536662/hsw.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:24.216Z",
+    "url": "https://api.hcaptcha.com/checksiteconfig?v=c881d6344a97750d1a05f8656dbe482a70ad153a&host=jobs.lever.co&sitekey=e33f87f8-88ec-4e1a-9a13-df9bbb1d8120&sc=1&swa=1&spst=1&se=c881d6344a97750d1a05f8656dbe482a70ad153a",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "content-encoding": "br",
+      "connection": "keep-alive",
+      "access-control-allow-credentials": "true",
+      "access-control-allow-methods": "GET, HEAD, POST, OPTIONS",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ff3ebd36de63-LAX",
+      "access-control-allow-origin": "https://newassets.hcaptcha.com",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:24 GMT",
+      "content-type": "application/json",
+      "vary": "Origin, Accept-Encoding",
+      "server": "cloudflare",
+      "access-control-allow-headers": "Cache-Control, Content-Type, DNT, Referer, User-Agent"
+    },
+    "body": {
+      "features": {
+        "custom_theme": true,
+        "enc_get_req": true
+      },
+      "c": {
+        "type": "hsw",
+        "req": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmIjowLCJzIjoyLCJ0IjoidyIsImQiOiJNK1VaRGFqYkY1cXF4T2R0a2RsVmJ3S0VZMEN2MzZEU1dFMjkrVHVxeTNmRWRrbytSWS9iQ01aM01xNEQ5QkZIdnhNcW10NnFKUm5WOHlabjF6L0xoNWl1K1hYWWFiM202L05nQWpxU1ViNEJjN0NEN2tCam9GQTkxbTB4UzlqeUxZTmVPK0xueGVHaVRRMTNJa3Ewd3BPSDVhY2ppYlN4bnI4RU5Xd0N4QmhZbW91ZU53MXYyN1FJY2o4WVlNMVZtR29Cc1d6VFdMcGlveFN3MHBLOXBXT2hVMGNiSWkzbHJDMHE1cDVDSXVxZ2FnTGtCZlZod3kvQ0poU2kxWDNVQ1V2MjRvM1QxSHAzS3k4VSs4ZHcwQT09WnRibjJsN3IvSGtIdjFHbyIsImwiOiIvYy84YTM0MGQ1MmZiMTVjMmU2YmYzYmIzODI4OWM4NWE5OGE3Y2EwNTAwN2U1N2NhODcyNzU0Y2ZiMmMxNTM2NjYyIiwiaSI6InNoYTI1Ni1YMDFra0NCU1liQmVqZFdFYW1saXVqK3ZleldxY2NSdit5N0VGTmVQNU9RPSIsImUiOjE3ODk5MjMxNDQsIm4iOiJoc3ciLCJjIjoxMDAwfQ.BlV1PbEXmA7BfGKv_5pc_7Y2nvOAq9VLWw5MKKaE7Rc"
+      },
+      "pass": true
+    }
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:24.586Z",
+    "method": "GET",
+    "url": "https://0c9e2041de54.w.hcaptcha.com/logo.png",
+    "resourceType": "fetch",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:24.588Z",
+    "method": "POST",
+    "url": "https://api.hcaptcha.com/checksiteconfig?v=c881d6344a97750d1a05f8656dbe482a70ad153a&host=jobs.lever.co&sitekey=e33f87f8-88ec-4e1a-9a13-df9bbb1d8120&sc=1&swa=1&spst=1&se=c881d6344a97750d1a05f8656dbe482a70ad153a",
+    "resourceType": "xhr",
+    "headers": {
+      "accept": "application/json",
+      "content-type": "text/plain",
+      "cookie": "hmt_id=e8e1de4a-224d-4cbd-ae41-4fdd368eb5bc; __cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:24.613Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=3600",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a3e1ff393d96b1b6-LAX",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-security-policy": "report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=csp1;",
+      "content-type": "text/html",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 20 Sep 2026 15:52:23 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "<!DOCTYPE html>\n<html lang=\"en\" data-id=\"hcaptcha-frame-c881d6344a97750d1a05f8656dbe482a70ad153a\">\n<head>\n    <title>hCaptcha</title>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"object-src 'none'; base-uri 'self'; worker-src blob:; script-src 'self' 'unsafe-eval' 'sha256-dW4mxJPnRb5urOrg2ivC7LYczGiM6spydj9zQIizLzM=';\">\n    <style type=\"text/css\">*{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}body,html{margin:0;padding:0;font-family:-apple-system,system-ui,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,\"Helvetica Neue\",Arial,sans-serif;overflow:hidden;height:100%;width:100%;background-color:rgba(255,255,255,0);background-color:transparent}fieldset{margin:0;padding:15px 20px;border:none}button:focus,input:focus,select:focus,textarea:focus{outline:0}:focus{border:none;outline:0}textarea{border:none;overflow:auto;outline:0;-webkit-box-shadow:none;-moz-box-shado...[truncated]"
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:24.684Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=3600",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a3e1ff393a042ee5-LAX",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-security-policy": "report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=csp1;",
+      "content-type": "text/html",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 20 Sep 2026 15:52:23 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff"
+    },
+    "body": "<!DOCTYPE html>\n<html lang=\"en\" data-id=\"hcaptcha-frame-c881d6344a97750d1a05f8656dbe482a70ad153a\">\n<head>\n    <title>hCaptcha</title>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta http-equiv=\"Content-Security-Policy\" content=\"object-src 'none'; base-uri 'self'; worker-src blob:; script-src 'self' 'unsafe-eval' 'sha256-dW4mxJPnRb5urOrg2ivC7LYczGiM6spydj9zQIizLzM=';\">\n    <style type=\"text/css\">*{-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}body,html{margin:0;padding:0;font-family:-apple-system,system-ui,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen,Ubuntu,\"Helvetica Neue\",Arial,sans-serif;overflow:hidden;height:100%;width:100%;background-color:rgba(255,255,255,0);background-color:transparent}fieldset{margin:0;padding:15px 20px;border:none}button:focus,input:focus,select:focus,textarea:focus{outline:0}:focus{border:none;outline:0}textarea{border:none;overflow:auto;outline:0;-webkit-box-shadow:none;-moz-box-shado...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:24.881Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/c/8a340d52fb15c2e6bf3bb38289c85a98a7ca05007e57ca872754cfb2c1536662/hsw.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:24.882Z",
+    "url": "https://api.hcaptcha.com/checksiteconfig?v=c881d6344a97750d1a05f8656dbe482a70ad153a&host=jobs.lever.co&sitekey=e33f87f8-88ec-4e1a-9a13-df9bbb1d8120&sc=1&swa=1&spst=1&se=c881d6344a97750d1a05f8656dbe482a70ad153a",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "content-encoding": "br",
+      "connection": "keep-alive",
+      "access-control-allow-credentials": "true",
+      "access-control-allow-methods": "GET, HEAD, POST, OPTIONS",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ff42eb9fde63-LAX",
+      "access-control-allow-origin": "https://newassets.hcaptcha.com",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:24 GMT",
+      "content-type": "application/json",
+      "vary": "Origin, Accept-Encoding",
+      "server": "cloudflare",
+      "access-control-allow-headers": "Cache-Control, Content-Type, DNT, Referer, User-Agent"
+    },
+    "body": {
+      "features": {
+        "custom_theme": true,
+        "enc_get_req": true
+      },
+      "c": {
+        "type": "hsw",
+        "req": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmIjowLCJzIjoyLCJ0IjoidyIsImQiOiJDd0t4U0RLZm1mem5lVDRLcVhMSEVEZE1tazhkN2M0dlFiNFVjTWhOUkd3bTBKU0sxRDh5d3gyd1VoWm9SdWt0bTlSdVNrMTR6ZFdRUW1lRDhPR3R6ZzFZT2JkQ01KL1pnNnlUdTNQOWphclVLUFZqVEFpQ1F1M2t1dFNwWWFMVmdWLzBwWkhlMC9aeWRJR1FRYTVwYjg0YTduNWdleWdVS1gvNXNicisxOG85bFp4RjdwQTFTR3FjeFE1cnhxcnA5M3duZVlGenRsdi9nR3JkTFU5aDFYdHZjVGwrTnlGeVhBZEpnZE15ZjZSSGtzRml3aHVkT1doWTMzTmtSeGc2K21ZV0hRKzU1ckc1RkRkbGE4b1hvZz09ZjlraHRpYlpwTzBtZXJpbCIsImwiOiIvYy84YTM0MGQ1MmZiMTVjMmU2YmYzYmIzODI4OWM4NWE5OGE3Y2EwNTAwN2U1N2NhODcyNzU0Y2ZiMmMxNTM2NjYyIiwiaSI6InNoYTI1Ni1YMDFra0NCU1liQmVqZFdFYW1saXVqK3ZleldxY2NSdit5N0VGTmVQNU9RPSIsImUiOjE3ODk5MjMxNDUsIm4iOiJoc3ciLCJjIjoxMDAwfQ.BHsJCn0tEh_llIRHfFisQ5vuFTyvbI8An_Uq2Ou96IE"
+      },
+      "pass": true
+    }
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:25.393Z",
+    "url": "https://jobs.lever.co/parseResume",
+    "status": 500,
+    "statusText": "Internal Server Error",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=15552000; includeSubDomains",
+      "cf-cache-status": "DYNAMIC",
+      "x-stream-path": "jobs",
+      "connection": "keep-alive",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ff3ddf56cb7e-LAX",
+      "date": "Sun, 20 Sep 2026 15:52:24 GMT",
+      "x-xss-protection": "1; mode=block",
+      "content-type": "text/html; charset=utf-8",
+      "server": "cloudflare"
+    },
+    "body": "<!DOCTYPE html><meta charset=\"utf-8\"><title>Internal server error – 500</title><style>@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metaboldlf-webfont-2017.woff\") format('woff');font-weight: 600;font-style: normal;}@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metanormal-webfont-2017.woff\") format('woff');font-weight: 400;font-style: normal;}@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metanormalitaliclf-webfont-2017.woff\") format('woff');font-weight: 400;font-style: italic;}@font-face {font-family: 'Meta';src: url(\"https://cdn.lever.co/fonts/Meta/metabolditaliclf-webfont-2017.woff\") format('woff');font-weight: 600;font-style: italic;}@font-face {font-family: 'Meta-Caps';src: url(\"https://cdn.lever.co/fonts/Meta/MetaScWeb-Normal.eot\");src: url(\"https://cdn.lever.co/fonts/Meta/MetaScWeb-Normal.woff\") format('woff');font-weight: 400;font-style: normal;}@font-face {font-family: 'Avenir';src: url(\"https://...[truncated]"
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:25.625Z",
+    "url": "https://newassets.hcaptcha.com/c/8a340d52fb15c2e6bf3bb38289c85a98a7ca05007e57ca872754cfb2c1536662/hsw.js",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "max-age=3024000",
+      "content-encoding": "gzip",
+      "cf-cache-status": "HIT",
+      "etag": "W/\"b5960a6317bb3f96a6d8edf91428fe1a\"",
+      "connection": "keep-alive",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ff409958d829-LAX",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:24 GMT",
+      "content-type": "application/javascript",
+      "vary": "Accept-Encoding, Origin",
+      "server": "cloudflare"
+    },
+    "body": "/* { \"version\": \"v1\", \"hash\": \"sha256-MEUCICTKhRMgi47PIfUHEmBT9MVN276dU7DGrCICijUXtZzUAiEAmVXD6q80NIVJ3q7MZ7kgs/p5axEQLhv803TocmxwOcg=\" } */\n!function DzZxs(){\"use strict\";var aXQ=function(aXQ,RL,aiK){var Bf=CS(RL);var aYM=S(32);var aLl=aXQ[S(18)];if(!aiK){for(var atJ=0;atJ<aLl;atJ+=1){var aJn=aXQ[S(35)](atJ);var uU=aJn<128?akV[aJn]:-1;aYM+=-1!==uU?Bf[uU]:aXQ[atJ]}return aYM}for(ajE=new Int8Array(128)[S(486)](-1),$Q=0,void 0;$Q<ain;$Q+=1){var ajE;var $Q;ajE[Bf[S(35)]($Q)]=$Q}for(var qZ=0;qZ<aLl;qZ+=1){var bbV=aXQ[S(35)](qZ);var jJ=bbV<128?ajE[bbV]:-1;aYM+=-1!==jJ?NA[jJ]:aXQ[qZ]}return aYM};var RL=function(aXQ){return alT(aXQ)},aiK=function(aXQ){return qQ(S(32),{[S(32)]:aXQ})||S(845)},Bf=function(aXQ,RL,aiK){try{adB=!1;var Bf=aRe(aXQ,RL);return Bf&&Bf[S(700)]&&Bf[S(701)]?[function(){var aYM;var aLl;var atJ;Bd(aXQ,RL,(aYM=Bf,aLl=RL,atJ=aiK,{[S(700)]:!0,[S(702)]:aYM[S(702)],[S(96)]:function(){return adB&&(adB=!1,atJ(aLl),adB=!0),aYM[S(3)]},[S(703)]:function(aXQ){adB&&(adB=!1,atJ(aLl),adB=...[truncated]"
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:26.389Z",
+    "url": "https://newassets.hcaptcha.com/c/8a340d52fb15c2e6bf3bb38289c85a98a7ca05007e57ca872754cfb2c1536662/hsw.js",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "max-age=3024000",
+      "content-encoding": "gzip",
+      "cf-cache-status": "HIT",
+      "etag": "W/\"b5960a6317bb3f96a6d8edf91428fe1a\"",
+      "connection": "keep-alive",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ff44cb412ee5-LAX",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:25 GMT",
+      "content-type": "application/javascript",
+      "vary": "Accept-Encoding, Origin",
+      "server": "cloudflare"
+    },
+    "body": "/* { \"version\": \"v1\", \"hash\": \"sha256-MEUCICTKhRMgi47PIfUHEmBT9MVN276dU7DGrCICijUXtZzUAiEAmVXD6q80NIVJ3q7MZ7kgs/p5axEQLhv803TocmxwOcg=\" } */\n!function DzZxs(){\"use strict\";var aXQ=function(aXQ,RL,aiK){var Bf=CS(RL);var aYM=S(32);var aLl=aXQ[S(18)];if(!aiK){for(var atJ=0;atJ<aLl;atJ+=1){var aJn=aXQ[S(35)](atJ);var uU=aJn<128?akV[aJn]:-1;aYM+=-1!==uU?Bf[uU]:aXQ[atJ]}return aYM}for(ajE=new Int8Array(128)[S(486)](-1),$Q=0,void 0;$Q<ain;$Q+=1){var ajE;var $Q;ajE[Bf[S(35)]($Q)]=$Q}for(var qZ=0;qZ<aLl;qZ+=1){var bbV=aXQ[S(35)](qZ);var jJ=bbV<128?ajE[bbV]:-1;aYM+=-1!==jJ?NA[jJ]:aXQ[qZ]}return aYM};var RL=function(aXQ){return alT(aXQ)},aiK=function(aXQ){return qQ(S(32),{[S(32)]:aXQ})||S(845)},Bf=function(aXQ,RL,aiK){try{adB=!1;var Bf=aRe(aXQ,RL);return Bf&&Bf[S(700)]&&Bf[S(701)]?[function(){var aYM;var aLl;var atJ;Bd(aXQ,RL,(aYM=Bf,aLl=RL,atJ=aiK,{[S(700)]:!0,[S(702)]:aYM[S(702)],[S(96)]:function(){return adB&&(adB=!1,atJ(aLl),adB=!0),aYM[S(3)]},[S(703)]:function(aXQ){adB&&(adB=!1,atJ(aLl),adB=...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:30.283Z",
+    "method": "GET",
+    "url": "https://jobs.lever.co/searchLocations?text=New%20Delhi",
+    "resourceType": "xhr",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "cf_clearance=1jDrstwtp2B7Z8PbLACROejbFUyKkj63oNF48OKWurQ-1789919540-1.2.1.1-0R8BKZRh5Alg4zR.SSEEgYufzqIY7YfPfnXUVByfbQvyrJMRRpi4aHiNbigo2qoe_L0MM9XGgoCH._A3UL8k0liZIAlkC_yO0CPZEmgvZIzH7EjelKga0BLpN8EZA0hEf6_kzW.4Dy54wBx4wOKZsNlLfZ9o2JDLt3WhvKuu.MKhXuxEBXVHD.dHIikbCdNu29kQGu6TJO3SFsaH.mKVYmqCRmX2BAyP_1TQlehofXfXg2oF_d1d8tx6MZBmncrBmAgYjSYQh_VQeDLJVrNClvOvtvX7E.5Hz0uU4dY9QOqPrS69_9GQbs1d9dcGEdtEoCB2V5gQ_umHubr1.aLAK620HSJ2FxLi58SJ6x3DfQ8; __cf_bm=BT_yjJ.OHN2Hmc4LPUuStw5pfJnKi5rvBI69BM1785Y-1789919540.5618997-1.0.1.1-XCxv0y5WIyGp6iK5Fdk.yBa3lxz1_uSb5UoPyxYkgE8jbXuQGPi56Hu7T6r4B7b9Ur7SS4_EZPaukLtYveUxpjbebaOg5y4ahVL06Fesyl5fXGlfgjYPtpr__XEt5v8E",
+      "referer": "https://jobs.lever.co/dutch/ef1c88fa-7c07-44d8-95ef-56f45dd4e1e5/apply",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:30.288Z",
+    "method": "GET",
+    "url": "https://cdn.lever.co/fonts/Meta/metanormal-webfont-2017.woff",
+    "resourceType": "font",
+    "headers": {
+      "accept": "*/*",
+      "origin": "https://jobs.lever.co",
+      "referer": "https://jobs.lever.co/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:39.875Z",
+    "method": "POST",
+    "url": "https://api.hcaptcha.com/getcaptcha/e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+    "resourceType": "xhr",
+    "headers": {
+      "cookie": "hmt_id=e8e1de4a-224d-4cbd-ae41-4fdd368eb5bc; __cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "accept": "application/json, application/octet-stream",
+      "content-type": "application/octet-stream",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": "��\u0002�{\"type\":\"hsw\",\"req\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJmIjowLCJzIjoyLCJ0IjoidyIsImQiOiJDd0t4U0RLZm1mem5lVDRLcVhMSEVEZE1tazhkN2M0dlFiNFVjTWhOUkd3bTBKU0sxRDh5d3gyd1VoWm9SdWt0bTlSdVNrMTR6ZFdRUW1lRDhPR3R6ZzFZT2JkQ01KL1pnNnlUdTNQOWphclVLUFZqVEFpQ1F1M2t1dFNwWWFMVmdWLzBwWkhlMC9aeWRJR1FRYTVwYjg0YTduNWdleWdVS1gvNXNicisxOG85bFp4RjdwQTFTR3FjeFE1cnhxcnA5M3duZVlGenRsdi9nR3JkTFU5aDFYdHZjVGwrTnlGeVhBZEpnZE15ZjZSSGtzRml3aHVkT1doWTMzTmtSeGc2K21ZV0hRKzU1ckc1RkRkbGE4b1hvZz09ZjlraHRpYlpwTzBtZXJpbCIsImwiOi...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:40.914Z",
+    "method": "GET",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/challenge/image_label_area_select/challenge.js",
+    "resourceType": "script",
+    "headers": {
+      "accept": "*/*",
+      "cookie": "__cf_bm=1nsyvhN7lo3ESPHHOED1QAn0pBrmg6peaOg7rkD4AdE-1789919537.7121344-1.0.1.1-xT4s8vrWk64fUFy5P9V8qfo9Jv1SQ7sltmYwquLsUmQR4kAKJb12wgSdZXLVRtm.vQPCWAZ.fzTP0N.YNZPIBFLn9OrsfAbDFaQ9AXJLV1I63AOljbbjwBdvftDKLm6v",
+      "referer": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/static/hcaptcha.html",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:40.916Z",
+    "url": "https://api.hcaptcha.com/getcaptcha/e33f87f8-88ec-4e1a-9a13-df9bbb1d8120",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "content-encoding": "gzip",
+      "cf-cache-status": "DYNAMIC",
+      "connection": "keep-alive",
+      "access-control-allow-credentials": "true",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ffa45f8ade63-LAX",
+      "access-control-allow-origin": "https://newassets.hcaptcha.com",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:40 GMT",
+      "content-type": "application/octet-stream",
+      "vary": "Origin, Accept-Encoding",
+      "server": "cloudflare",
+      "set-cookie": "__cflb=0H28vk2VKwPbLoawFj9ote4RZxB9Q78vFiusuYbd8JR; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 20 Sep 2026 16:22:40 GMT"
+    },
+    "body": "\u0018V��b�8Kԓ�8\u0010Y\u000f�\u001b\\4����\u0013=,]���׉�\u0016\r�cZ\rV��Ɓ}�\u000e��\u000be\u001c\u0011�GM7�#^�H�B�?�#�\u0011P��\u0000��G����?ި�\u0007!�P�'���zD \u001e�U#�ԗ�\u00186P�A'D�VYN�\fD�\u0000H\u0012{q�N����\u000f\u0019%�K!A�����\u0005�2�<��G\u0018�Bimo��8<\u0019���ڗ�\u0004\u000e��=\u001dQ�嚳֢��'�\u0011�,�dl7�\u000e��a�\u000614/T�o��lWO(�]���\rD�u\u001c��\u0012�\u0002��b�۲B�\u000b\r%ۘ4\u0014��a�g�\r���ÖٖO\u001elP\t�Ե\u0016�E*H���{�[�*t͘Q<�_h\u001a�J\fK\u001c��^�\r�y�N�����\u00158��W<~8\u0013���4}��=�z���\u001a�c���c!�hȿ�Hjb�\u0016w{�\u0016ֹ\u0017\u001e��.JDh�Jy/\n\u0007y�g\u000b�g6���q�}O��{\u0001%򹆖\u0015\u001a��\u0019��U}���hv�r�L�W���\u001f\u001d�K��Ղ��T��8�e�\u0017�NC\u0013_�\u000e��ó�Y��M�NJ�v����I����}\u0013�0V��c\u0017���<�f����/%Z�\u001d\u0013}�ǽ#��KN��AC\u0015#�M\f�'\u001eh�3�l�h���EL��0�N�Ӳt(�D�+��Ŷۀ\u0005�\"&��\u0005�E�Ge@nA}�\"K\u001e�P�\u0013��Ã�~\u0000Lη�h��\u001f�@+\u0013t\u000b\b�M��]Kc���\u0007�ב<6N\u0014\u001a�\u0019)`r<:��Ϯ({X�-�\u0004V\u001e�-u�o\u000f���h=\t�������W��\u0017n�R�\"�\\��VAz�ؕd�����|J�b� FT�\fĜt\u0006c֯�{\u000e��\t��\u001aS�6�\t_�\u001c\u0015�}��Z���\\�ʹd�U�P��K��\u0019'�K1p�k@�$�2�p�8��\u001f�v[�C���\u0002%�@��dߜ\u0018�\f�;��\u0007\u0000�|/\u0017�gա3\u00079\n\u001e$�\f�k҂\u000faơ�-֮�V�j2gR��rr0I�X����\u0019���_K�g׾\n��׬,�\u0003�\u0013F+[�\u0018�\u0014�'&�4bڪ�C\u000f�A�TU��O\u0005�\u0012��s��|�\u0001�\u001f�B/�옯_\u001a�e,s��dD��g|�\u0005ܸ�e�M�2c�B.ޒ\u001a�J3�Q߻݀.K�E\u0002j�o�Jy�r�����1J0}�9l��GA��^�bXPXP�\u0013\u0013U�\u0016s\u0001\u001f�8>�'px,\u000b���y^,��ϐ���ʧ'�r\u0013aR\u0001��$\u0019�8a�p�{\\XP&/Z�P\\@P>I�Z����F��|�.\u0016PGV��&{S_EP...[truncated]"
+  },
+  {
+    "type": "REQUEST",
+    "timestamp": "2026-09-20T15:52:41.216Z",
+    "method": "GET",
+    "url": "https://imgs3.hcaptcha.com/tip/9b667fa0430692a05e178a0277bd53aa5dec245178f1c8655fa99a4f931693dc/bb80f7fff45a4c83cfc56c8f6a3ada920ad1eba71e3f4a087ccb951cfbfb8604.jpeg",
+    "resourceType": "image",
+    "headers": {
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "origin": "https://newassets.hcaptcha.com",
+      "referer": "https://newassets.hcaptcha.com/",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Google Chrome\";v=\"153\", \"Not_A Brand\";v=\"8\", \"Chromium\";v=\"153\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:41.218Z",
+    "url": "https://newassets.hcaptcha.com/captcha/v1/c881d6344a97750d1a05f8656dbe482a70ad153a/challenge/image_label_area_select/challenge.js",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "max-age=3600",
+      "content-encoding": "gzip",
+      "cf-cache-status": "HIT",
+      "etag": "\"7c82fea7c4eca3638590f7aa69af36f3\"",
+      "connection": "keep-alive",
+      "x-content-type-options": "nosniff",
+      "cf-ray": "a3e1ffa8f8572ee5-LAX",
+      "accept-ranges": "bytes",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "content-length": "11049",
+      "date": "Sun, 20 Sep 2026 15:52:41 GMT",
+      "content-type": "text/javascript",
+      "vary": "Origin, accept-encoding",
+      "server": "cloudflare"
+    },
+    "body": "/* https://hcaptcha.com/license */\nvar image_label_area_select=function(t,i,e,s,n,o,h,a,l){\"use strict\";n=n&&Object.prototype.hasOwnProperty.call(n,\"default\")?n[\"default\"]:n,h=h&&Object.prototype.hasOwnProperty.call(h,\"default\")?h[\"default\"]:h;var r=new s.Theme;function p(t){i.Extend.self(this,i.BaseComponent),this.bounding=null,this.dimensions=null,this.scale=1,this._image=null,this._aspect=1,this._visible=!1,this._offset=0,this.element=this.initComponent(o.Path)}function c(t){i.Extend.self(this,i.BaseComponent),this.bounding=null,this.dimensions=null,this.scale=1,this._aspect=1,this._visible=!1,this._offset=0,this._videoPlayer=null,this._handlePauseEvent=this._handlePauseEvent.bind(this),this.element=this.initComponent(o.Path)}function u(t){i.Extend.self(this,i.BaseComponent),this.config=t||{},this.bounding={left:0,top:0,right:0,bottom:0},this.dimensions=null,this.scale=1,this._asset=null,this.element=this.initComponent(o.Path),this.state={pendingVisibility:null,visible:!1,isLoading:...[truncated]"
+  },
+  {
+    "type": "RESPONSE",
+    "timestamp": "2026-09-20T15:52:43.172Z",
+    "url": "https://imgs3.hcaptcha.com/tip/9b667fa0430692a05e178a0277bd53aa5dec245178f1c8655fa99a4f931693dc/bb80f7fff45a4c83cfc56c8f6a3ada920ad1eba71e3f4a087ccb951cfbfb8604.jpeg",
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "access-control-max-age": "3000",
+      "cf-cache-status": "REVALIDATED",
+      "access-control-allow-methods": "GET, HEAD",
+      "x-content-type-options": "nosniff",
+      "expires": "Mon, 21 Sep 2026 15:52:42 GMT",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "date": "Sun, 20 Sep 2026 15:52:42 GMT",
+      "content-type": "image/jpeg",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "cache-control": "public, max-age=86400",
+      "connection": "keep-alive",
+      "cross-origin-resource-policy": "cross-origin",
+      "cf-ray": "a3e1ffb0089c2a8e-LAX",
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "content-length": "44758",
+      "server": "cloudflare"
+    },
+    "body": "����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\u0003\u0002\u0002\u0003\u0002\u0002\u0003\u0003\u0003\u0003\u0004\u0003\u0003\u0004\u0005\b\u0005\u0005\u0004\u0004\u0005\n\u0007\u0007\u0006\b\f\n\f\f\u000b\n\u000b\u000b\r\u000e\u0012\u0010\r\u000e\u0011\u000e\u000b\u000b\u0010\u0016\u0010\u0011\u0013\u0014\u0015\u0015\u0015\f\u000f\u0017\u0018\u0016\u0014\u0018\u0012\u0014\u0015\u0014��\u0000C\u0001\u0003\u0004\u0004\u0005\u0004\u0005\t\u0005\u0005\t\u0014\r\u000b\r\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014\u0014��\u0000\u0011\b\u0001@\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000�E�`ǯ\u0015(|�\nƎ�\u0007j�;����m(\u001c���ɪZ��/=��k�U�d�\u0019O�\u0018��l\u0013��E޼���l|\u001a�9�g��\u0000ѫ^�^G�T�σZ��G�-�\u0000�j�s�tr����\u0000A��\u0000����Z�u�W��5���A0\u001ao�Ϭ���\f��\u0002N1�Rq��\u001d��~ę�i�e_����S��\u0016Ev���UwӔ��\rh\u0012\u0005D̀y���&�3n,�\u0019U�\nºW\fY�i\u0015�;��N��\u000e�2k�\u0013k����9�)\u0011Vd^�ֶ��B\t�;UD��ŀ�Ҭ�\u0014'&\u0018��w���c\u0007�ٖ�gB�`�|�IF P�3�\fA\u001aX�9�?�v'�k����X��𮰌\u000e:V\u0015\u001e�H>�������j3�H��\u0000FM_vg\u0015����le��\u0001\u001d��\u0007�D��OQ�s��\u001dH���\u0000�#�K�\u001f�\u0005kzIX����\u0000ш�\u0007�H�:]�����jɤHI��+�2...[truncated]"
+  }
+]

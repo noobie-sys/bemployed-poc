@@ -1,0 +1,265 @@
+{
+  "startTime": "2026-09-17T17:49:50.358Z",
+  "status": "SUCCESS_CLEAN_PASS",
+  "ats": "greenhouse",
+  "library": "patchright",
+  "resumeMatched": "resume.pdf",
+  "jobDetails": {
+    "jobId": "6a206cea902d19201c7b2159",
+    "title": "Software Development Engineer 3, Nurture",
+    "company": "Pushpay",
+    "location": "United States",
+    "workModel": "Remote",
+    "applyUrl": "https://job-boards.greenhouse.io/embed/job_app?for=pushpay&token=7977689&utm_source=jobright",
+    "matchRationale": "Direct match for Aman Gupta: Full Stack Developer with React, TypeScript, Node.js, and API system development experience"
+  },
+  "candidateDetails": {
+    "fullName": "Aman Gupta",
+    "firstName": "Aman",
+    "lastName": "Gupta",
+    "email": "amangupta954055@gmail.com",
+    "phone": "8076469167",
+    "rawPhone": "+918076469167",
+    "locationQuery": "San Francisco, CA",
+    "homeLocation": "New Delhi, India",
+    "linkedIn": "https://www.linkedin.com/in/aman-gupta-673977414/",
+    "github": "https://github.com/noobie-sys",
+    "title": "Full Stack Developer",
+    "compensationExpectations": "$120,000 / year",
+    "resumeFile": "resume.pdf"
+  },
+  "fingerprintChecks": {
+    "webdriver": false,
+    "hasChrome": true,
+    "pluginsLength": 5,
+    "pwInitScripts": false,
+    "innerWidth": 1440,
+    "innerHeight": 813,
+    "outerWidth": 1440,
+    "outerHeight": 900
+  },
+  "captchaDetection": {
+    "beforeSubmit": {
+      "context": "pre_submit",
+      "timestamp": "2026-09-17T17:51:09.481Z",
+      "recaptchaDetected": true,
+      "hcaptchaDetected": false,
+      "turnstileDetected": false,
+      "activeModalChallenge": false,
+      "details": {
+        "recaptchaFrames": [
+          {
+            "index": 1,
+            "src": "https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k=6LfmcbcpAAAAAChNTbhUShzUOAMj_wY9LQIvLFX",
+            "title": "reCAPTCHA",
+            "width": 256,
+            "height": 60,
+            "computedVisibility": "visible",
+            "computedDisplay": "inline",
+            "visible": false
+          }
+        ],
+        "hcaptchaFrames": [],
+        "turnstileFrames": [],
+        "challengeContainers": [
+          {
+            "selector": "#g-recaptcha-response-100000",
+            "siteKey": null,
+            "hasValue": false,
+            "valueLength": 0
+          },
+          {
+            "selector": "textarea[name=\"g-recaptcha-response\"]",
+            "siteKey": null,
+            "hasValue": false,
+            "valueLength": 0
+          }
+        ],
+        "tokens": {}
+      }
+    },
+    "afterSubmit": {
+      "context": "post_submit_sec_2",
+      "timestamp": "2026-09-17T17:51:13.060Z",
+      "recaptchaDetected": true,
+      "hcaptchaDetected": false,
+      "turnstileDetected": false,
+      "activeModalChallenge": false,
+      "details": {
+        "recaptchaFrames": [
+          {
+            "index": 1,
+            "src": "https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k=6LfmcbcpAAAAAChNTbhUShzUOAMj_wY9LQIvLFX",
+            "title": "reCAPTCHA",
+            "width": 256,
+            "height": 60,
+            "computedVisibility": "visible",
+            "computedDisplay": "inline",
+            "visible": false
+          }
+        ],
+        "hcaptchaFrames": [],
+        "turnstileFrames": [],
+        "challengeContainers": [
+          {
+            "selector": "#g-recaptcha-response-100000",
+            "siteKey": null,
+            "hasValue": true,
+            "valueLength": 2361
+          },
+          {
+            "selector": "textarea[name=\"g-recaptcha-response\"]",
+            "siteKey": null,
+            "hasValue": true,
+            "valueLength": 2361
+          }
+        ],
+        "tokens": {
+          "recaptcha": "0cAFcWeA53YR9O5lFjs_qM0zi1rE7O..."
+        }
+      }
+    },
+    "challengeAppeared": false,
+    "tokenGeneratedSilently": true
+  },
+  "steps": [
+    {
+      "step": "browser_launched",
+      "timestamp": "2026-09-17T17:49:51.589Z",
+      "details": {
+        "library": "patchright",
+        "mode": "headed",
+        "channel": "chrome",
+        "viewport": "natural"
+      }
+    },
+    {
+      "step": "page_opened",
+      "timestamp": "2026-09-17T17:50:03.362Z",
+      "details": {
+        "title": "Job Application for Software Development Engineer 3, Nurture at Pushpay",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=pushpay&token=7977689&utm_source=jobright"
+      }
+    },
+    {
+      "step": "scrolled_to_form",
+      "timestamp": "2026-09-17T17:50:06.413Z",
+      "details": {
+        "scrollY": 640
+      }
+    },
+    {
+      "step": "resume_parsed_and_verified",
+      "timestamp": "2026-09-17T17:50:24.528Z",
+      "details": {
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "phone": ""
+      }
+    },
+    {
+      "step": "all_fields_populated",
+      "timestamp": "2026-09-17T17:51:05.837Z",
+      "details": {
+        "timestamp": "2026-09-17T17:51:05.837Z"
+      }
+    },
+    {
+      "step": "pre_submit_audit",
+      "timestamp": "2026-09-17T17:51:09.484Z",
+      "details": {
+        "preSubmitCaptcha": {
+          "context": "pre_submit",
+          "timestamp": "2026-09-17T17:51:09.481Z",
+          "recaptchaDetected": true,
+          "hcaptchaDetected": false,
+          "turnstileDetected": false,
+          "activeModalChallenge": false,
+          "details": {
+            "recaptchaFrames": [
+              {
+                "index": 1,
+                "src": "https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k=6LfmcbcpAAAAAChNTbhUShzUOAMj_wY9LQIvLFX",
+                "title": "reCAPTCHA",
+                "width": 256,
+                "height": 60,
+                "computedVisibility": "visible",
+                "computedDisplay": "inline",
+                "visible": false
+              }
+            ],
+            "hcaptchaFrames": [],
+            "turnstileFrames": [],
+            "challengeContainers": [
+              {
+                "selector": "#g-recaptcha-response-100000",
+                "siteKey": null,
+                "hasValue": false,
+                "valueLength": 0
+              },
+              {
+                "selector": "textarea[name=\"g-recaptcha-response\"]",
+                "siteKey": null,
+                "hasValue": false,
+                "valueLength": 0
+              }
+            ],
+            "tokens": {}
+          }
+        },
+        "formValidation": {
+          "formExists": true,
+          "formValid": true,
+          "invalidCount": 0,
+          "invalidElements": [],
+          "firstNameVal": "Aman",
+          "lastNameVal": "Gupta",
+          "emailVal": "amangupta954055@gmail.com",
+          "phoneVal": "(807) 646-9167",
+          "legalNameVal": "Aman Gupta",
+          "gTokenVal": null
+        }
+      }
+    },
+    {
+      "step": "submit_clicked",
+      "timestamp": "2026-09-17T17:51:10.898Z",
+      "details": {
+        "timestamp": "2026-09-17T17:51:10.898Z"
+      }
+    },
+    {
+      "step": "test_completed",
+      "timestamp": "2026-09-17T17:51:30.478Z",
+      "details": {
+        "summary": "Browser fingerprint and human emulation passed invisible risk check. reCAPTCHA Enterprise silent token generated without challenge tiles.",
+        "challengeAppeared": false,
+        "tokenGeneratedSilently": true,
+        "submittedSuccessfully": true,
+        "currentUrl": "https://job-boards.greenhouse.io/embed/job_app?for=pushpay&token=7977689&utm_source=jobright",
+        "title": "Job Application for Software Development Engineer 3, Nurture at Pushpay"
+      }
+    }
+  ],
+  "screenshots": [
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/01_page_opened.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/02_scrolled_to_form.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/03_resume_uploaded.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/04_resume_parsed_verified.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/05_fields_and_questions_filled.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/06_ready_to_submit.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/07_submit_clicked.png",
+    "/Users/aman/Developer/poc/copilot-poc/greenhouse-ats-poc/screenshots/08_final_outcome.png"
+  ],
+  "finalOutcome": {
+    "summary": "Browser fingerprint and human emulation passed invisible risk check. reCAPTCHA Enterprise silent token generated without challenge tiles.",
+    "challengeAppeared": false,
+    "tokenGeneratedSilently": true,
+    "submittedSuccessfully": true,
+    "currentUrl": "https://job-boards.greenhouse.io/embed/job_app?for=pushpay&token=7977689&utm_source=jobright",
+    "title": "Job Application for Software Development Engineer 3, Nurture at Pushpay"
+  },
+  "endTime": "2026-09-17T17:51:30.478Z",
+  "emailVerificationPrompted": true
+}

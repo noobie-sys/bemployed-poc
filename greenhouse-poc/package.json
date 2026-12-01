@@ -1,0 +1,21 @@
+{
+  "name": "greenhouse-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "POC: automatically fill a Greenhouse job application with rebrowser-playwright",
+  "scripts": {
+    "apply": "tsx src/index.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "install-browsers": "node node_modules/rebrowser-playwright/node_modules/playwright-core/cli.js install chromium"
+  },
+  "dependencies": {
+    "patchright": "^1.63.0",
+    "rebrowser-playwright": "^1.52.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
